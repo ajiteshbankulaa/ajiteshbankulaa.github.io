@@ -88,3 +88,25 @@ a:hover,summary:hover strong{text-decoration:underline}
 .benchmark strong{letter-spacing:-.05em}
 .benchmark small{color:#464646;margin-top:3px}
 @media(max-width:680px){.feature-row{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+/* Evidence links sit below the write-up without competing with it. */
+.evidence-link{
+  color:#525252;
+  font-size:.86rem;
+  font-weight:400;
+  text-decoration-thickness:1px;
+  text-decoration-color:#858585;
+  text-underline-offset:3px;
+}
+.evidence-link:hover,.evidence-link:focus-visible{
+  color:var(--ink);
+  text-decoration-color:currentColor;
+}
+#sound ul{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 20px;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
