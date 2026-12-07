@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="style.css?v=2026v1" />
-  <script src="palette.js?v=2026v1"></script>
+  <link rel="stylesheet" href="style.css?v=2026v2" />
+  <script src="palette.js?v=2026v2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,13 +18,14 @@
     <div class="brand-row">
       <a class="brand" href="index.html">Ajitesh Bankula</a>
     </div>
-    <p class="sidebar-bio">Software engineer in Atlanta. UIUC MCS · RPI BS.</p>
+    <p class="sidebar-bio">Software engineer in Atlanta. UIUC M.C.S. · RPI B.S.</p>
 
     <div class="theme-controls" role="group" aria-label="Theme and accent color">
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       </button>
+      <span class="controls-divider" aria-hidden="true"></span>
       <div class="ink-swatches">
         <button type="button" class="ink-dot" data-ink-choice="cobalt" aria-label="Cobalt accent" aria-pressed="true"></button>
         <button type="button" class="ink-dot" data-ink-choice="copper" aria-label="Copper accent" aria-pressed="false"></button>
@@ -55,9 +56,6 @@
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-      </button>
-      <button type="button" class="ink-cycle-btn" data-ink-cycle aria-label="Cycle accent color">
-        <span class="ink-cycle-swatch" aria-hidden="true"></span>
       </button>
       <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
         Menu
@@ -93,22 +91,22 @@
     <main id="main" class="page-container">
       <section class="page-header">
         <h1>About</h1>
-        <p class="page-lead">Outside of software engineering, I spend my time boxing, staying active, and designing independent games.</p>
+        <p class="page-lead">Away from software engineering, I box, exercise, and make independent games.</p>
       </section>
 
       <section class="section-block" aria-label="Hobbies">
         <div class="section-header">
           <h2>Outside work</h2>
         </div>
-        <div class="grid-2">
-          <article class="card card-subtle">
-            <h3 class="card-title">Boxing</h3>
-            <p class="card-body">I box and enjoy working on footwork, timing, and technical fundamentals.</p>
-          </article>
-          <article class="card card-subtle">
-            <h3 class="card-title">Exercise</h3>
-            <p class="card-body">I like staying active and keeping a consistent training routine away from the keyboard.</p>
-          </article>
+        <div class="editorial-grid-2">
+          <div class="editorial-item">
+            <h3>Boxing</h3>
+            <p>I box and enjoy working on footwork and technique.</p>
+          </div>
+          <div class="editorial-item">
+            <h3>Exercise</h3>
+            <p>I like staying active and making time for exercise.</p>
+          </div>
         </div>
       </section>
 
@@ -156,11 +154,11 @@
             <div class="subsections">
               <div>
                 <h4>The city after dark</h4>
-                <p class="card-body">The streets are where the two halves of the design meet. Carved arches, screened windows, and canals shape the place during the day; after dark, signs and reflections pull your eye through it.</p>
+                <p class="card-body">The streets are where the two halves of the design meet. Carved arches, screened windows, and canals shape the place during the day. After dark, signs and reflections pull your eye through it.</p>
               </div>
               <div>
                 <h4>One tool, three verbs</h4>
-                <p class="card-body">The Triveni started in the fiction as a civic repair tool. Bind holds unstable machinery together, Sever cuts damaged parts away, and Return brings material back—grounding combat in equipment people once used to keep the city running.</p>
+                <p class="card-body">The Triveni started in the fiction as a civic repair tool. Bind holds unstable machinery together, Sever cuts damaged parts away, and Return brings material back, grounding combat in equipment people once used to keep the city running.</p>
               </div>
               <div>
                 <h4>Inside the prototype</h4>
@@ -169,32 +167,32 @@
             </div>
           </article>
 
-          <div class="grid-2">
-            <article class="card">
-              <div class="card-meta">
-                <span>Python · Pygame</span>
+          <div class="divider-list">
+            <article class="divider-row">
+              <div class="divider-row-main">
+                <div class="divider-row-meta">Python · Pygame</div>
+                <h3>Dungeon Pong</h3>
+                <p>A paddle game set inside the Cathedral of Return. Five dungeons hold 25 encounters apiece, pairing relic draft sidegrades with boss patterns that give the player new timing problems.</p>
               </div>
-              <h3 class="card-title"><a href="https://github.com/ajiteshbankulaa/dungeon-pong">Dungeon Pong</a></h3>
-              <p class="card-body">A paddle game set inside the Cathedral of Return. Five dungeons hold 25 encounters apiece, pairing relic draft sidegrades with boss patterns that introduce new timing problems.</p>
-              <div class="card-links">
+              <div class="divider-row-links">
                 <a href="https://github.com/ajiteshbankulaa/dungeon-pong">Source ↗</a>
               </div>
             </article>
 
-            <article class="card">
-              <div class="card-meta">
-                <span>Private prototype · Roblox</span>
+            <article class="divider-row">
+              <div class="divider-row-main">
+                <div class="divider-row-meta">Private prototype · Roblox</div>
+                <h3>Don’t Wake the Giants</h3>
+                <p>A stealth game where dashing has an audible cost. A stealth meter exposes how dash noise alters a giant’s chase behavior, paired with touch-friendly inventory grids and mobile HUD controls.</p>
               </div>
-              <h3 class="card-title">Don’t Wake the Giants</h3>
-              <p class="card-body">A stealth game where dashing has an audible cost. A stealth meter exposes how dash noise alters a giant’s chase behavior, paired with touch-friendly inventory grids and mobile HUD controls.</p>
             </article>
 
-            <article class="card">
-              <div class="card-meta">
-                <span>Private prototype · Roblox</span>
+            <article class="divider-row">
+              <div class="divider-row-main">
+                <div class="divider-row-meta">Private prototype · Roblox</div>
+                <h3>Territorial Conquest</h3>
+                <p>A 2.5D strategy match starting with one capital. A server-authoritative simulation drives neutral expansion, troop growth, attacks, bots, and victory checks with room codes and map themes.</p>
               </div>
-              <h3 class="card-title">Territorial Conquest</h3>
-              <p class="card-body">A 2.5D strategy match starting with one capital. A server-authoritative simulation drives neutral expansion, troop growth, attacks, bots, and victory checks with room codes and map themes.</p>
             </article>
           </div>
         </div>
@@ -216,6 +214,6 @@
     </footer>
   </div>
 
-  <script defer src="site.js?v=2026v1"></script>
+  <script defer src="site.js?v=2026v2"></script>
 </body>
 </html>

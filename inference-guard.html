@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="style.css?v=2026v1" />
-  <script src="palette.js?v=2026v1"></script>
+  <link rel="stylesheet" href="style.css?v=2026v2" />
+  <script src="palette.js?v=2026v2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,13 +18,14 @@
     <div class="brand-row">
       <a class="brand" href="index.html">Ajitesh Bankula</a>
     </div>
-    <p class="sidebar-bio">Software engineer in Atlanta. UIUC MCS · RPI BS.</p>
+    <p class="sidebar-bio">Software engineer in Atlanta. UIUC M.C.S. · RPI B.S.</p>
 
     <div class="theme-controls" role="group" aria-label="Theme and accent color">
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       </button>
+      <span class="controls-divider" aria-hidden="true"></span>
       <div class="ink-swatches">
         <button type="button" class="ink-dot" data-ink-choice="cobalt" aria-label="Cobalt accent" aria-pressed="true"></button>
         <button type="button" class="ink-dot" data-ink-choice="copper" aria-label="Copper accent" aria-pressed="false"></button>
@@ -55,9 +56,6 @@
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-      </button>
-      <button type="button" class="ink-cycle-btn" data-ink-cycle aria-label="Cycle accent color">
-        <span class="ink-cycle-swatch" aria-hidden="true"></span>
       </button>
       <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
         Menu
@@ -95,7 +93,7 @@
 
       <section class="page-header">
         <h1>eBPF Inference Guard</h1>
-        <p class="page-lead">Following an inference request from the Linux kernel to a settled double-entry ledger job.</p>
+        <p class="page-lead">Following an inference request from the Linux kernel to a settled PostgreSQL ledger job.</p>
 
         <div class="meta-strip">
           <div class="meta-item">
@@ -114,61 +112,76 @@
       </section>
 
       <figure class="diagram-card">
-        <svg class="arch-svg" viewBox="0 0 760 120" role="img" aria-label="Request path from XDP filter to Go gateway, Kafka, Temporal, and PostgreSQL ledger">
-          <defs>
-            <marker id="arrow-ig" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-              <path d="M 0 1 L 9 5 L 0 9 z" fill="var(--accent)" />
-            </marker>
-          </defs>
-          <rect class="arch-node-accent" x="10" y="24" width="144" height="72" rx="6" />
-          <text class="arch-title" x="82" y="54" text-anchor="middle">XDP Filter</text>
-          <text class="arch-sub" x="82" y="74" text-anchor="middle">veth · 1.16M pps</text>
+        <div class="diagram-scroll">
+          <svg class="arch-svg" viewBox="0 0 760 120" role="img" aria-label="Request path from XDP filter to Go gateway, Kafka, Temporal, and PostgreSQL ledger">
+            <defs>
+              <marker id="arrow-ig" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 9 5 L 0 9 z" fill="var(--accent)" />
+              </marker>
+            </defs>
+            <rect class="arch-node-accent" x="10" y="24" width="144" height="72" rx="6" />
+            <text class="arch-title" x="82" y="54" text-anchor="middle">XDP Filter</text>
+            <text class="arch-sub" x="82" y="74" text-anchor="middle">veth · 1.16M pps</text>
 
-          <line class="arch-edge" x1="154" y1="60" x2="176" y2="60" marker-end="url(#arrow-ig)" />
+            <line class="arch-edge" x1="154" y1="60" x2="176" y2="60" marker-end="url(#arrow-ig)" />
 
-          <rect class="arch-node" x="182" y="24" width="136" height="72" rx="6" />
-          <text class="arch-title" x="250" y="54" text-anchor="middle">Go Gateway</text>
-          <text class="arch-sub" x="250" y="74" text-anchor="middle">Sig + token budget</text>
+            <rect class="arch-node" x="182" y="24" width="136" height="72" rx="6" />
+            <text class="arch-title" x="250" y="54" text-anchor="middle">Go Gateway</text>
+            <text class="arch-sub" x="250" y="74" text-anchor="middle">Sig + token budget</text>
 
-          <line class="arch-edge" x1="318" y1="60" x2="340" y2="60" marker-end="url(#arrow-ig)" />
+            <line class="arch-edge" x1="318" y1="60" x2="340" y2="60" marker-end="url(#arrow-ig)" />
 
-          <rect class="arch-node" x="346" y="24" width="102" height="72" rx="6" />
-          <text class="arch-title" x="397" y="54" text-anchor="middle">Kafka</text>
-          <text class="arch-sub" x="397" y="74" text-anchor="middle">Verified jobs</text>
+            <rect class="arch-node" x="346" y="24" width="102" height="72" rx="6" />
+            <text class="arch-title" x="397" y="54" text-anchor="middle">Kafka</text>
+            <text class="arch-sub" x="397" y="74" text-anchor="middle">Verified jobs</text>
 
-          <line class="arch-edge" x1="448" y1="60" x2="470" y2="60" marker-end="url(#arrow-ig)" />
+            <line class="arch-edge" x1="448" y1="60" x2="470" y2="60" marker-end="url(#arrow-ig)" />
 
-          <rect class="arch-node" x="476" y="24" width="118" height="72" rx="6" />
-          <text class="arch-title" x="535" y="54" text-anchor="middle">Temporal</text>
-          <text class="arch-sub" x="535" y="74" text-anchor="middle">Workflow engine</text>
+            <rect class="arch-node" x="476" y="24" width="118" height="72" rx="6" />
+            <text class="arch-title" x="535" y="54" text-anchor="middle">Temporal</text>
+            <text class="arch-sub" x="535" y="74" text-anchor="middle">Workflow engine</text>
 
-          <line class="arch-edge" x1="594" y1="60" x2="616" y2="60" marker-end="url(#arrow-ig)" />
+            <line class="arch-edge" x1="594" y1="60" x2="616" y2="60" marker-end="url(#arrow-ig)" />
 
-          <rect class="arch-node" x="622" y="24" width="128" height="72" rx="6" />
-          <text class="arch-title" x="686" y="54" text-anchor="middle">FastAPI Ledger</text>
-          <text class="arch-sub" x="686" y="74" text-anchor="middle">PostgreSQL</text>
-        </svg>
-        <figcaption>Request path: packet ingress filtering, signature/budget enforcement, event streaming, and durable settlement.</figcaption>
+            <rect class="arch-node" x="622" y="24" width="128" height="72" rx="6" />
+            <text class="arch-title" x="686" y="54" text-anchor="middle">FastAPI Ledger</text>
+            <text class="arch-sub" x="686" y="74" text-anchor="middle">PostgreSQL</text>
+          </svg>
+        </div>
+
+        <ol class="arch-flow-mobile" aria-label="Request path steps">
+          <li class="arch-flow-step is-entry"><strong>XDP Filter</strong><span>veth · 1.16M pps</span></li>
+          <li class="arch-flow-arrow" aria-hidden="true">↓</li>
+          <li class="arch-flow-step"><strong>Go Gateway</strong><span>Sig + token budget</span></li>
+          <li class="arch-flow-arrow" aria-hidden="true">↓</li>
+          <li class="arch-flow-step"><strong>Kafka</strong><span>Verified jobs</span></li>
+          <li class="arch-flow-arrow" aria-hidden="true">↓</li>
+          <li class="arch-flow-step"><strong>Temporal</strong><span>Workflow engine</span></li>
+          <li class="arch-flow-arrow" aria-hidden="true">↓</li>
+          <li class="arch-flow-step"><strong>FastAPI Ledger</strong><span>PostgreSQL</span></li>
+        </ol>
+
+        <figcaption>Request path: kernel packet filtering, gateway checks, Kafka queue, Temporal workflow, and PostgreSQL settlement.</figcaption>
       </figure>
 
       <section class="case-section">
         <h2>Overview</h2>
-        <p>eBPF Inference Guard gates inbound inference traffic at the Linux network interface before requests reach user-space billing and orchestration services. Unwanted packets are dropped at XDP, while valid requests are authenticated, budgeted, queued, and settled in a double-entry ledger.</p>
+        <p>eBPF Inference Guard gates inbound inference traffic at the Linux network interface before requests reach user-space billing and orchestration services. Unwanted packets are dropped at XDP, while valid requests are verified, budgeted, queued, and settled in a double-entry ledger.</p>
       </section>
 
       <section class="case-section">
         <h2>Architecture</h2>
         <ul class="case-list">
-          <li><strong>XDP kernel filter (C / eBPF):</strong> Drops disallowed traffic directly at the network interface before socket buffer allocation.</li>
-          <li><strong>Go gateway:</strong> Verifies each agent’s cryptographic signature and checks token budgets (with Redis state) prior to enqueueing work.</li>
-          <li><strong>Kafka &amp; Temporal:</strong> Publishes verified jobs to Kafka and coordinates durable settlement execution through Temporal workflows.</li>
-          <li><strong>FastAPI + PostgreSQL ledger:</strong> Records settled inference charges in a double-entry ledger backed by PostgreSQL.</li>
+          <li><strong>XDP filter (C / eBPF):</strong> Drops traffic at the network interface before socket buffer allocation.</li>
+          <li><strong>Go gateway:</strong> Checks each agent’s signature and token budget before publishing a verified job to Kafka.</li>
+          <li><strong>Kafka &amp; Temporal:</strong> Passes verified jobs to Kafka while a Temporal workflow coordinates settlement.</li>
+          <li><strong>FastAPI + PostgreSQL ledger:</strong> Records settled jobs in a double-entry ledger backed by PostgreSQL.</li>
         </ul>
       </section>
 
       <section class="case-section">
         <h2>Benchmark &amp; scope</h2>
-        <p>On an isolated virtual Ethernet pair running on an AWS EKS worker node, generic XDP dropped a median <strong>1.16 million packets per second</strong>. This benchmark isolates and measures the packet filter alone rather than end-to-end gateway throughput.</p>
+        <p>On an isolated virtual Ethernet pair on an AWS EKS worker node, generic XDP dropped a median <strong>1.16 million packets per second</strong>. The benchmark measures the packet filter alone.</p>
       </section>
 
       <section class="case-section">
@@ -201,6 +214,6 @@
     </footer>
   </div>
 
-  <script defer src="site.js?v=2026v1"></script>
+  <script defer src="site.js?v=2026v2"></script>
 </body>
 </html>

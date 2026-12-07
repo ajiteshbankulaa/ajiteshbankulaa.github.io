@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="style.css?v=2026v1" />
-  <script src="palette.js?v=2026v1"></script>
+  <link rel="stylesheet" href="style.css?v=2026v2" />
+  <script src="palette.js?v=2026v2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,13 +18,14 @@
     <div class="brand-row">
       <a class="brand" href="index.html">Ajitesh Bankula</a>
     </div>
-    <p class="sidebar-bio">Software engineer in Atlanta. UIUC MCS · RPI BS.</p>
+    <p class="sidebar-bio">Software engineer in Atlanta. UIUC M.C.S. · RPI B.S.</p>
 
     <div class="theme-controls" role="group" aria-label="Theme and accent color">
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       </button>
+      <span class="controls-divider" aria-hidden="true"></span>
       <div class="ink-swatches">
         <button type="button" class="ink-dot" data-ink-choice="cobalt" aria-label="Cobalt accent" aria-pressed="true"></button>
         <button type="button" class="ink-dot" data-ink-choice="copper" aria-label="Copper accent" aria-pressed="false"></button>
@@ -55,9 +56,6 @@
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-      </button>
-      <button type="button" class="ink-cycle-btn" data-ink-cycle aria-label="Cycle accent color">
-        <span class="ink-cycle-swatch" aria-hidden="true"></span>
       </button>
       <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
         Menu
@@ -96,30 +94,24 @@
           <h1>Experience</h1>
           <a class="btn btn-primary" href="Ajitesh_Bankula_Internship_Resume.pdf">Download Resume ↗</a>
         </div>
-        <p class="page-lead">Industry fellowships, internships, computer science education, and undergraduate research.</p>
+        <p class="page-lead">Fellowships, internships, computer science degrees, and undergraduate research at RPI.</p>
       </section>
 
       <section class="section-block" id="education">
         <div class="section-header">
           <h2>Education</h2>
         </div>
-        <div class="grid-2">
-          <article class="card">
-            <div class="card-meta">
-              <span>Expected May 2028</span>
-              <span>Graduate</span>
-            </div>
-            <h3 class="card-title">University of Illinois Urbana-Champaign</h3>
-            <p class="card-body">Master of Computer Science (M.C.S.)</p>
-          </article>
-          <article class="card">
-            <div class="card-meta">
-              <span>December 2026</span>
-              <span>Undergraduate</span>
-            </div>
-            <h3 class="card-title">Rensselaer Polytechnic Institute</h3>
-            <p class="card-body">B.S. in Computer Science · Undergraduate Researcher &amp; Teaching Assistant</p>
-          </article>
+        <div class="editorial-grid-2">
+          <div class="editorial-item">
+            <div class="editorial-meta">Expected May 2028</div>
+            <h3>University of Illinois Urbana&#8209;Champaign</h3>
+            <p>Master of Computer Science (M.C.S.)</p>
+          </div>
+          <div class="editorial-item">
+            <div class="editorial-meta">December 2026</div>
+            <h3>Rensselaer Polytechnic Institute</h3>
+            <p>B.S. in Computer Science · Undergraduate Researcher &amp; Teaching Assistant</p>
+          </div>
         </div>
       </section>
 
@@ -127,54 +119,37 @@
         <div class="section-header">
           <h2>Work experience</h2>
         </div>
-        <div class="stack-list">
-          <article class="card" id="handshake">
+        <div class="role-list">
+          <article class="role-entry" id="handshake">
             <div class="role-header">
               <h3>AI Engineering Fellow</h3>
-              <span class="mono card-meta">Apr–Aug 2026</span>
+              <span class="mono editorial-meta">Apr–Aug 2026</span>
             </div>
             <div class="role-org">Handshake</div>
-            <p class="card-body">Reproduced bugs and implemented reference fixes across Python, C++, and Go repositories. Built Docker test suites and deterministic edge-case harnesses to verify whether model-generated patches fixed underlying behavior.</p>
-            <div class="tag-row">
-              <span class="tag">Python</span>
-              <span class="tag">C++</span>
-              <span class="tag">Go</span>
-              <span class="tag">Docker</span>
-            </div>
+            <p class="card-body">Reproduced bugs and implemented reference fixes in Python, C++, and Go repositories. Used Docker test suites and deterministic edge cases to verify whether model-generated patches fixed underlying behavior.</p>
+            <div class="role-stack">Python · C++ · Go · Docker</div>
           </article>
 
-          <article class="card" id="aortem">
+          <article class="role-entry" id="aortem">
             <div class="role-header">
               <h3>Software Engineering Intern</h3>
-              <span class="mono card-meta">Mar–Apr 2026</span>
+              <span class="mono editorial-meta">Mar–Apr 2026</span>
             </div>
             <div class="role-org">Aortem Inc. (VenturSeed)</div>
-            <p class="card-body">Built FastAPI validation endpoints and a Vue frontend for deploying Dart serverless functions, backed by a shared provisioning workflow generating cloud-specific configurations for AWS, GCP, and Azure.</p>
-            <div class="tag-row">
-              <span class="tag">FastAPI</span>
-              <span class="tag">Vue</span>
-              <span class="tag">AWS / GCP / Azure</span>
-            </div>
-            <div class="card-links">
-              <a href="dart-cloud-functions.html">Aortem write-up</a>
-            </div>
+            <p class="card-body">Built FastAPI endpoints and a Vue frontend to validate deployment inputs for Dart serverless functions, backed by a shared provisioning workflow generating cloud-specific configurations for AWS, GCP, and Azure.</p>
+            <div class="role-stack">FastAPI · Vue · AWS · GCP · Azure</div>
+            <a class="role-link" href="dart-cloud-functions.html">Aortem write-up →</a>
           </article>
 
-          <article class="card" id="research">
+          <article class="role-entry" id="research">
             <div class="role-header">
               <h3>Undergraduate Researcher &amp; Teaching Assistant</h3>
-              <span class="mono card-meta">Mar–Aug 2025</span>
+              <span class="mono editorial-meta">Mar–Aug 2025</span>
             </div>
             <div class="role-org">Rensselaer Polytechnic Institute</div>
-            <p class="card-body">Built PyTorch inference hooks and a frame-level analysis pipeline to study and mitigate temporal color and contrast drift in Stable Video Diffusion. Alongside research, served as a Teaching Assistant at RPI.</p>
-            <div class="tag-row">
-              <span class="tag">PyTorch</span>
-              <span class="tag">NumPy</span>
-              <span class="tag">OpenCV</span>
-            </div>
-            <div class="card-links">
-              <a href="https://ajiteshbankulaa.github.io/BiasedSDVideoGeneration/">Research archive ↗</a>
-            </div>
+            <p class="card-body">Built PyTorch inference hooks and a frame-analysis pipeline for the Stable Video Diffusion drift study below. Alongside research, worked as a teaching assistant at RPI.</p>
+            <div class="role-stack">PyTorch · NumPy · OpenCV</div>
+            <a class="role-link" href="https://ajiteshbankulaa.github.io/BiasedSDVideoGeneration/">Research archive ↗</a>
           </article>
         </div>
       </section>
@@ -189,7 +164,7 @@
               <span>Undergraduate Research · 2025</span>
             </div>
             <h3 class="card-title">Why does the color drift?</h3>
-            <p class="card-body">A generated video can start with balanced colors and look washed out a few frames later. Measuring eight frame-level metrics across 35 Stable Video Diffusion clips (560 frames), I traced decoder activation behavior with NumPy and linear regression and applied a four-channel correction hook at inference time with model weights held fixed.</p>
+            <p class="card-body">A generated video can start with balanced colors and look washed out a few frames later. Measuring eight frame-level metrics across 35 Stable Video Diffusion clips (560 frames), I traced what the decoder was doing with NumPy and linear regression, then applied a four-channel correction hook at inference time with model weights held fixed.</p>
             <div class="card-links">
               <a href="https://ajiteshbankulaa.github.io/BiasedSDVideoGeneration/">Paper, slides &amp; code ↗</a>
             </div>
@@ -202,25 +177,19 @@
           </div>
         </div>
 
-        <div class="grid-2" style="margin-top: 16px;">
-          <article class="card card-subtle">
-            <div class="card-meta">
-              <span>Hackathon · 2025</span>
-            </div>
-            <h3 class="card-title">HackRPI 2025 — 1st Place Overall</h3>
-            <p class="card-body">Built TrashCam, pairing UDP sensor telemetry with multi-frame YOLOv8 detection and a live React monitoring dashboard.</p>
-            <div class="card-links">
-              <a href="trashcam.html">Project write-up</a>
-            </div>
-          </article>
+        <div class="editorial-grid-2 honors-grid">
+          <div class="editorial-item">
+            <div class="editorial-meta">Hackathon · 2025</div>
+            <h3>HackRPI 2025, 1st Place Overall</h3>
+            <p>Our TrashCam team paired UDP sensor readings with multi-frame YOLOv8 tracking and a React dashboard.</p>
+            <a class="editorial-item-link" href="trashcam.html">Project write-up →</a>
+          </div>
 
-          <article class="card card-subtle">
-            <div class="card-meta">
-              <span>Teaching</span>
-            </div>
-            <h3 class="card-title">Computer Science Teaching Assistant</h3>
-            <p class="card-body">Supported undergraduate coursework and students during lab sessions and office hours at Rensselaer Polytechnic Institute.</p>
-          </article>
+          <div class="editorial-item">
+            <div class="editorial-meta">Teaching</div>
+            <h3>Teaching assistant at RPI</h3>
+            <p>Alongside research, I worked as a teaching assistant at Rensselaer Polytechnic Institute.</p>
+          </div>
         </div>
       </section>
     </main>
@@ -240,6 +209,6 @@
     </footer>
   </div>
 
-  <script defer src="site.js?v=2026v1"></script>
+  <script defer src="site.js?v=2026v2"></script>
 </body>
 </html>

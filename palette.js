@@ -38,23 +38,28 @@
       const selected = btn.dataset.inkChoice === ink;
       btn.setAttribute('aria-pressed', String(selected));
     });
-
-    document.querySelectorAll('[data-ink-cycle]').forEach((btn) => {
-      btn.dataset.currentInk = ink;
-      btn.setAttribute('title', `Accent color: ${ink} (click to switch)`);
-    });
   }
 
-  function apply() {
+  function apply(instant = false) {
+    if (instant) {
+      root.classList.add('theme-switching');
+    }
     root.dataset.mode = resolveMode();
     root.dataset.ink = ink;
     syncControls();
+    if (instant) {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          root.classList.remove('theme-switching');
+        });
+      });
+    }
   }
 
-  apply();
+  apply(false);
 
   media.addEventListener('change', () => {
-    if (storedMode === 'auto') apply();
+    if (storedMode === 'auto') apply(true);
   });
 
   document.addEventListener('DOMContentLoaded', () => {
@@ -67,7 +72,7 @@
         try {
           localStorage.setItem('portfolio-mode', storedMode);
         } catch {}
-        apply();
+        apply(true);
       });
     });
 
@@ -79,18 +84,7 @@
         try {
           localStorage.setItem('portfolio-ink', ink);
         } catch {}
-        apply();
-      });
-    });
-
-    document.querySelectorAll('[data-ink-cycle]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const nextIndex = (INKS.indexOf(ink) + 1) % INKS.length;
-        ink = INKS[nextIndex];
-        try {
-          localStorage.setItem('portfolio-ink', ink);
-        } catch {}
-        apply();
+        apply(true);
       });
     });
   });

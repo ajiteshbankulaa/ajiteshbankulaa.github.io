@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Open source contributions to Soundscape, Terraform AWS Provider, and Dask Kubernetes by Ajitesh Bankula." />
+  <meta name="description" content="Open source pull requests and proposals to Soundscape, Terraform AWS Provider, and Dask Kubernetes by Ajitesh Bankula." />
   <title>Open Source — Ajitesh Bankula</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="style.css?v=2026v1" />
-  <script src="palette.js?v=2026v1"></script>
+  <link rel="stylesheet" href="style.css?v=2026v2" />
+  <script src="palette.js?v=2026v2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,13 +18,14 @@
     <div class="brand-row">
       <a class="brand" href="index.html">Ajitesh Bankula</a>
     </div>
-    <p class="sidebar-bio">Software engineer in Atlanta. UIUC MCS · RPI BS.</p>
+    <p class="sidebar-bio">Software engineer in Atlanta. UIUC M.C.S. · RPI B.S.</p>
 
     <div class="theme-controls" role="group" aria-label="Theme and accent color">
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       </button>
+      <span class="controls-divider" aria-hidden="true"></span>
       <div class="ink-swatches">
         <button type="button" class="ink-dot" data-ink-choice="cobalt" aria-label="Cobalt accent" aria-pressed="true"></button>
         <button type="button" class="ink-dot" data-ink-choice="copper" aria-label="Copper accent" aria-pressed="false"></button>
@@ -55,9 +56,6 @@
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-      </button>
-      <button type="button" class="ink-cycle-btn" data-ink-cycle aria-label="Cycle accent color">
-        <span class="ink-cycle-swatch" aria-hidden="true"></span>
       </button>
       <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
         Menu
@@ -93,7 +91,7 @@
     <main id="main" class="page-container">
       <section class="page-header" id="source">
         <h1>Open Source</h1>
-        <p class="page-lead">Pull requests and proposals across cloud infrastructure, distributed Python, and iOS accessibility.</p>
+        <p class="page-lead">Pull requests across cloud infrastructure, distributed Python, and iOS accessibility.</p>
       </section>
 
       <section class="stack-list" aria-label="Open source contributions">
@@ -103,8 +101,8 @@
             <span>2 Pull Requests</span>
           </div>
           <h2 class="card-title">Soundscape</h2>
-          <p class="card-body">Soundscape uses spatial audio to help blind and low-vision travelers orient themselves. I proposed an opt-in spoken GPS accuracy update when the app starts, wakes, or is triggered manually so users know when location confidence drops.</p>
-          <p class="card-body">I also moved hard-coded English labels in the About screen and headset menu into translation strings so language switching works consistently.</p>
+          <p class="card-body">Soundscape uses spatial audio to help blind and low-vision travelers get a sense of what’s around them. I proposed an opt-in spoken GPS accuracy update when the app starts, wakes, or is triggered manually so users know when location confidence drops.</p>
+          <p class="card-body">I also submitted a pull request moving hard-coded English labels in the About screen and headset menu into translation strings so language switching works consistently.</p>
           <div class="tag-row">
             <span class="tag">iOS</span>
             <span class="tag">Accessibility</span>
@@ -112,7 +110,7 @@
           </div>
           <div class="card-links">
             <a href="https://github.com/soundscape-community/soundscape/pull/216">GPS proposal (PR #216) ↗</a>
-            <a href="https://github.com/soundscape-community/soundscape/pull/242">Localization fix (PR #242) ↗</a>
+            <a href="https://github.com/soundscape-community/soundscape/pull/242">Localization proposal (PR #242) ↗</a>
           </div>
         </article>
 
@@ -123,7 +121,7 @@
               <span>HashiCorp</span>
             </div>
             <h2 class="card-title">Terraform AWS Provider</h2>
-            <p class="card-body">AWS can accept a delete request while an AWS Backup vault still exists. I added waiter polling until the vault is fully deleted, with a configurable timeout, and verified the change against live AWS.</p>
+            <p class="card-body">AWS can accept a delete request while an AWS Backup vault still exists. I submitted a change that polls until the vault is gone, with a configurable timeout, and tested it against AWS.</p>
             <div class="tag-row">
               <span class="tag">Go</span>
               <span class="tag">AWS SDK</span>
@@ -140,7 +138,7 @@
               <span>Dask</span>
             </div>
             <h2 class="card-title">Dask Kubernetes</h2>
-            <p class="card-body">Added setup-time input validation to <code>KubeCluster</code> to catch conflicting keyword options passed alongside a custom cluster specification before provisioning starts.</p>
+            <p class="card-body">Submitted setup-time input validation for <code>KubeCluster</code> to catch conflicting keyword options passed alongside a custom cluster spec before provisioning starts.</p>
             <div class="tag-row">
               <span class="tag">Python</span>
               <span class="tag">Kubernetes</span>
@@ -169,6 +167,6 @@
     </footer>
   </div>
 
-  <script defer src="site.js?v=2026v1"></script>
+  <script defer src="site.js?v=2026v2"></script>
 </body>
 </html>

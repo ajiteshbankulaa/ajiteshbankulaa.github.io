@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="style.css?v=2026v1" />
-  <script src="palette.js?v=2026v1"></script>
+  <link rel="stylesheet" href="style.css?v=2026v2" />
+  <script src="palette.js?v=2026v2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,13 +18,14 @@
     <div class="brand-row">
       <a class="brand" href="index.html">Ajitesh Bankula</a>
     </div>
-    <p class="sidebar-bio">Software engineer in Atlanta. UIUC MCS · RPI BS.</p>
+    <p class="sidebar-bio">Software engineer in Atlanta. UIUC M.C.S. · RPI B.S.</p>
 
     <div class="theme-controls" role="group" aria-label="Theme and accent color">
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       </button>
+      <span class="controls-divider" aria-hidden="true"></span>
       <div class="ink-swatches">
         <button type="button" class="ink-dot" data-ink-choice="cobalt" aria-label="Cobalt accent" aria-pressed="true"></button>
         <button type="button" class="ink-dot" data-ink-choice="copper" aria-label="Copper accent" aria-pressed="false"></button>
@@ -55,9 +56,6 @@
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-      </button>
-      <button type="button" class="ink-cycle-btn" data-ink-cycle aria-label="Cycle accent color">
-        <span class="ink-cycle-swatch" aria-hidden="true"></span>
       </button>
       <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
         Menu
@@ -93,7 +91,7 @@
     <main id="main" class="page-container">
       <section class="page-header" id="work">
         <h1>Projects</h1>
-        <p class="page-lead">Selected systems infrastructure, ML research, full-stack applications, and developer tools.</p>
+        <p class="page-lead">Systems infrastructure, ML research, full-stack web apps, and developer tools.</p>
       </section>
 
       <div class="filter-bar" role="group" aria-label="Filter projects by category">
@@ -104,7 +102,7 @@
         <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Tools</button>
       </div>
 
-      <section aria-label="Project list">
+      <section class="section-block" aria-label="Project list">
         <div class="grid-2">
           <article class="card project-card" id="guard" data-category="systems">
             <div class="card-meta">
@@ -112,13 +110,12 @@
               <span>Systems</span>
             </div>
             <h2 class="card-title"><a href="inference-guard.html">eBPF Inference Guard</a></h2>
-            <p class="card-body">XDP kernel packet filter, Go signature &amp; token-budget gateway, Kafka, Temporal settlement workflow, and FastAPI double-entry PostgreSQL ledger. Generic XDP dropped 1.16M pps median on an isolated AWS EKS veth pair.</p>
+            <p class="card-body">XDP kernel packet filter, Go signature and token-budget gateway, Kafka, Temporal workflow, and FastAPI PostgreSQL ledger. Generic XDP dropped 1.16M pps median on an isolated AWS EKS veth pair.</p>
             <div class="tag-row">
               <span class="tag">Go</span>
               <span class="tag">C / eBPF</span>
               <span class="tag">Kafka</span>
               <span class="tag">Temporal</span>
-              <span class="tag">PostgreSQL</span>
             </div>
             <div class="card-links">
               <a href="inference-guard.html">Write-up</a>
@@ -168,7 +165,7 @@
               <span>1st Place HackRPI</span>
             </div>
             <h2 class="card-title"><a href="trashcam.html">TrashCam</a></h2>
-            <p class="card-body">Waste-monitoring system pairing UDP sensor readings with multi-frame YOLOv8 object tracking, backed by FastAPI and a React dashboard refreshing every two seconds.</p>
+            <p class="card-body">Waste-monitoring system pairing UDP sensor readings with multi-frame YOLOv8 object tracking, backed by FastAPI and a React dashboard refreshing every 2 seconds.</p>
             <div class="tag-row">
               <span class="tag">YOLOv8</span>
               <span class="tag">UDP</span>
@@ -187,7 +184,7 @@
               <span>NASA Space Apps</span>
             </div>
             <h2 class="card-title"><a href="https://umbra-x.mbra.workers.dev/?intro=1">Umbra-X</a></h2>
-            <p class="card-body">Browser 3D visualization comparing lunar landing dates and Shackleton Ridge pads against terrain, sunlight, Earth visibility, and battery constraints—cutting modeled obstruction from 103.7h to 4.8h.</p>
+            <p class="card-body">Browser 3D tool comparing lunar landing dates and Shackleton Ridge pads against terrain, sunlight, Earth visibility, and battery constraints, cutting modeled obstruction from 103.7h to 4.8h.</p>
             <div class="tag-row">
               <span class="tag">3D Visualization</span>
               <span class="tag">Web</span>
@@ -203,7 +200,7 @@
               <span>MIT License</span>
             </div>
             <h2 class="card-title"><a href="https://github.com/ajiteshbankulaa/local-net">Local Net</a></h2>
-            <p class="card-body">Self-hosted local LLM workspace combining chat, project files, and a persistent personal agent through a Python harness in either a browser dashboard or Windows app window.</p>
+            <p class="card-body">Local LLM workspace bringing chat, project files, and a persistent personal agent into one Python harness running in a browser dashboard or Windows app window.</p>
             <div class="tag-row">
               <span class="tag">Python</span>
               <span class="tag">Windows</span>
@@ -221,7 +218,7 @@
           <h2>Technical skills</h2>
         </div>
         <div class="skills-grid">
-          <div class="skill-card">
+          <div class="skill-group">
             <h3>Systems &amp; infrastructure</h3>
             <ul class="skill-list">
               <li><span>Go, C, Linux / eBPF, XDP</span><a href="inference-guard.html">Inference Guard</a></li>
@@ -231,7 +228,7 @@
             </ul>
           </div>
 
-          <div class="skill-card">
+          <div class="skill-group">
             <h3>AI &amp; evaluation</h3>
             <ul class="skill-list">
               <li><span>PyTorch, NumPy, OpenCV</span><a href="background.html#rpi">RPI Research</a></li>
@@ -240,7 +237,7 @@
             </ul>
           </div>
 
-          <div class="skill-card">
+          <div class="skill-group">
             <h3>Full stack</h3>
             <ul class="skill-list">
               <li><span>FastAPI, Vue, AWS / GCP / Azure</span><a href="dart-cloud-functions.html">Aortem</a></li>
@@ -248,7 +245,7 @@
             </ul>
           </div>
 
-          <div class="skill-card">
+          <div class="skill-group">
             <h3>Mobile, 3D &amp; game development</h3>
             <ul class="skill-list">
               <li><span>iOS Accessibility &amp; Localization</span><a href="contributions.html#sound">Soundscape</a></li>
@@ -275,6 +272,6 @@
     </footer>
   </div>
 
-  <script defer src="site.js?v=2026v1"></script>
+  <script defer src="site.js?v=2026v2"></script>
 </body>
 </html>

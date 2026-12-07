@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="style.css?v=2026v1" />
-  <script src="palette.js?v=2026v1"></script>
+  <link rel="stylesheet" href="style.css?v=2026v2" />
+  <script src="palette.js?v=2026v2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,13 +18,14 @@
     <div class="brand-row">
       <a class="brand" href="index.html">Ajitesh Bankula</a>
     </div>
-    <p class="sidebar-bio">Software engineer in Atlanta. UIUC MCS · RPI BS.</p>
+    <p class="sidebar-bio">Software engineer in Atlanta. UIUC M.C.S. · RPI B.S.</p>
 
     <div class="theme-controls" role="group" aria-label="Theme and accent color">
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       </button>
+      <span class="controls-divider" aria-hidden="true"></span>
       <div class="ink-swatches">
         <button type="button" class="ink-dot" data-ink-choice="cobalt" aria-label="Cobalt accent" aria-pressed="true"></button>
         <button type="button" class="ink-dot" data-ink-choice="copper" aria-label="Copper accent" aria-pressed="false"></button>
@@ -55,9 +56,6 @@
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-      </button>
-      <button type="button" class="ink-cycle-btn" data-ink-cycle aria-label="Cycle accent color">
-        <span class="ink-cycle-swatch" aria-hidden="true"></span>
       </button>
       <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
         Menu
@@ -95,7 +93,7 @@
 
       <section class="page-header">
         <h1>TrashCam</h1>
-        <p class="page-lead">Camera detections and UDP sensor readings unified in a live waste-monitoring dashboard.</p>
+        <p class="page-lead">Camera detections and sensor readings in a live waste-monitoring dashboard.</p>
 
         <div class="meta-strip">
           <div class="meta-item">
@@ -114,53 +112,66 @@
       </section>
 
       <figure class="diagram-card">
-        <svg class="arch-svg" viewBox="0 0 700 160" role="img" aria-label="TrashCam pipeline combining YOLOv8 camera detections and UDP sensor streams through multi-frame tracking, FastAPI, and React dashboard">
-          <defs>
-            <marker id="arrow-tc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-              <path d="M 0 1 L 9 5 L 0 9 z" fill="var(--accent)" />
-            </marker>
-          </defs>
-          <rect class="arch-node-accent" x="12" y="16" width="146" height="54" rx="6" />
-          <text class="arch-title" x="85" y="40" text-anchor="middle">Camera Feed</text>
-          <text class="arch-sub" x="85" y="57" text-anchor="middle">YOLOv8 detections</text>
+        <div class="diagram-scroll">
+          <svg class="arch-svg" viewBox="0 0 700 160" role="img" aria-label="TrashCam pipeline combining YOLOv8 camera detections and UDP sensor streams through multi-frame tracking, FastAPI, and React dashboard">
+            <defs>
+              <marker id="arrow-tc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 9 5 L 0 9 z" fill="var(--accent)" />
+              </marker>
+            </defs>
+            <rect class="arch-node-accent" x="12" y="16" width="146" height="54" rx="6" />
+            <text class="arch-title" x="85" y="40" text-anchor="middle">Camera Feed</text>
+            <text class="arch-sub" x="85" y="57" text-anchor="middle">YOLOv8 detections</text>
 
-          <rect class="arch-node" x="12" y="90" width="146" height="54" rx="6" />
-          <text class="arch-title" x="85" y="114" text-anchor="middle">Hardware Sensors</text>
-          <text class="arch-sub" x="85" y="131" text-anchor="middle">UDP stream</text>
+            <rect class="arch-node" x="12" y="90" width="146" height="54" rx="6" />
+            <text class="arch-title" x="85" y="114" text-anchor="middle">Hardware Sensors</text>
+            <text class="arch-sub" x="85" y="131" text-anchor="middle">UDP stream</text>
 
-          <path class="arch-edge" d="M 158 43 C 180 43, 180 78, 200 78" marker-end="url(#arrow-tc)" />
-          <path class="arch-edge" d="M 158 117 C 180 117, 180 82, 200 82" marker-end="url(#arrow-tc)" />
+            <path class="arch-edge" d="M 158 43 C 180 43, 180 78, 200 78" marker-end="url(#arrow-tc)" />
+            <path class="arch-edge" d="M 158 117 C 180 117, 180 82, 200 82" marker-end="url(#arrow-tc)" />
 
-          <rect class="arch-node" x="206" y="44" width="154" height="72" rx="6" />
-          <text class="arch-title" x="283" y="74" text-anchor="middle">Frame Tracker</text>
-          <text class="arch-sub" x="283" y="94" text-anchor="middle">Identity persistence</text>
+            <rect class="arch-node" x="206" y="44" width="154" height="72" rx="6" />
+            <text class="arch-title" x="283" y="74" text-anchor="middle">Frame Tracker</text>
+            <text class="arch-sub" x="283" y="94" text-anchor="middle">Identity persistence</text>
 
-          <line class="arch-edge" x1="360" y1="80" x2="388" y2="80" marker-end="url(#arrow-tc)" />
+            <line class="arch-edge" x1="360" y1="80" x2="388" y2="80" marker-end="url(#arrow-tc)" />
 
-          <rect class="arch-node" x="394" y="44" width="132" height="72" rx="6" />
-          <text class="arch-title" x="460" y="74" text-anchor="middle">FastAPI</text>
-          <text class="arch-sub" x="460" y="94" text-anchor="middle">Ingestion API</text>
+            <rect class="arch-node" x="394" y="44" width="132" height="72" rx="6" />
+            <text class="arch-title" x="460" y="74" text-anchor="middle">FastAPI</text>
+            <text class="arch-sub" x="460" y="94" text-anchor="middle">Ingestion API</text>
 
-          <line class="arch-edge" x1="526" y1="80" x2="554" y2="80" marker-end="url(#arrow-tc)" />
+            <line class="arch-edge" x1="526" y1="80" x2="554" y2="80" marker-end="url(#arrow-tc)" />
 
-          <rect class="arch-node" x="560" y="44" width="128" height="72" rx="6" />
-          <text class="arch-title" x="624" y="74" text-anchor="middle">React UI</text>
-          <text class="arch-sub" x="624" y="94" text-anchor="middle">2s live refresh</text>
-        </svg>
-        <figcaption>System pipeline: combining visual object tracking with UDP sensor packets into a live React monitor.</figcaption>
+            <rect class="arch-node" x="560" y="44" width="128" height="72" rx="6" />
+            <text class="arch-title" x="624" y="74" text-anchor="middle">React UI</text>
+            <text class="arch-sub" x="624" y="94" text-anchor="middle">2s live refresh</text>
+          </svg>
+        </div>
+
+        <ol class="arch-flow-mobile" aria-label="TrashCam pipeline steps">
+          <li class="arch-flow-step is-entry"><strong>Camera + UDP Sensors</strong><span>YOLOv8 + sensor stream</span></li>
+          <li class="arch-flow-arrow" aria-hidden="true">↓</li>
+          <li class="arch-flow-step"><strong>Frame Tracker</strong><span>Identity across frames</span></li>
+          <li class="arch-flow-arrow" aria-hidden="true">↓</li>
+          <li class="arch-flow-step"><strong>FastAPI</strong><span>Ingestion API</span></li>
+          <li class="arch-flow-arrow" aria-hidden="true">↓</li>
+          <li class="arch-flow-step"><strong>React UI</strong><span>2s live refresh</span></li>
+        </ol>
+
+        <figcaption>System pipeline: combining YOLOv8 tracking with UDP sensor packets into a live React dashboard.</figcaption>
       </figure>
 
       <section class="case-section">
         <h2>Overview</h2>
-        <p>TrashCam pairs real-time computer vision with physical sensor telemetry to monitor discarded waste streams. The team won first place overall at HackRPI 2025.</p>
+        <p>TrashCam pairs UDP sensor readings with YOLOv8 object detections to monitor waste streams. The team took first place overall at HackRPI 2025.</p>
       </section>
 
       <section class="case-section">
         <h2>Engineering details</h2>
         <ul class="case-list">
-          <li><strong>YOLOv8 + multi-frame tracking:</strong> Maintains consistent object identities across successive camera frames instead of double-counting detections.</li>
-          <li><strong>UDP sensor fusion:</strong> Ingests low-overhead UDP sensor packets alongside vision detections.</li>
-          <li><strong>FastAPI + React dashboard:</strong> Serves live detection and sensor state to a React interface refreshing every two seconds.</li>
+          <li><strong>YOLOv8 + multi-frame tracking:</strong> Keeps each object’s identity across successive observations instead of double-counting detections.</li>
+          <li><strong>UDP sensor readings:</strong> Pairs hardware sensor packets with camera observations.</li>
+          <li><strong>FastAPI + React dashboard:</strong> Feeds live detections and sensor readings to a React interface refreshing every two seconds.</li>
         </ul>
       </section>
 
@@ -191,6 +202,6 @@
     </footer>
   </div>
 
-  <script defer src="site.js?v=2026v1"></script>
+  <script defer src="site.js?v=2026v2"></script>
 </body>
 </html>

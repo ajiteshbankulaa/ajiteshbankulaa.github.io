@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="style.css?v=2026v1" />
-  <script src="palette.js?v=2026v1"></script>
+  <link rel="stylesheet" href="style.css?v=2026v2" />
+  <script src="palette.js?v=2026v2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,13 +18,14 @@
     <div class="brand-row">
       <a class="brand" href="index.html">Ajitesh Bankula</a>
     </div>
-    <p class="sidebar-bio">Software engineer in Atlanta. UIUC MCS · RPI BS.</p>
+    <p class="sidebar-bio">Software engineer in Atlanta. UIUC M.C.S. · RPI B.S.</p>
 
     <div class="theme-controls" role="group" aria-label="Theme and accent color">
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       </button>
+      <span class="controls-divider" aria-hidden="true"></span>
       <div class="ink-swatches">
         <button type="button" class="ink-dot" data-ink-choice="cobalt" aria-label="Cobalt accent" aria-pressed="true"></button>
         <button type="button" class="ink-dot" data-ink-choice="copper" aria-label="Copper accent" aria-pressed="false"></button>
@@ -55,9 +56,6 @@
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-      </button>
-      <button type="button" class="ink-cycle-btn" data-ink-cycle aria-label="Cycle accent color">
-        <span class="ink-cycle-swatch" aria-hidden="true"></span>
       </button>
       <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
         Menu
@@ -114,55 +112,68 @@
       </section>
 
       <figure class="diagram-card">
-        <svg class="arch-svg" viewBox="0 0 700 180" role="img" aria-label="Deployment flow from Vue frontend through FastAPI validation and shared provisioner to AWS, GCP, and Azure">
-          <defs>
-            <marker id="arrow-ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-              <path d="M 0 1 L 9 5 L 0 9 z" fill="var(--accent)" />
-            </marker>
-          </defs>
-          <rect class="arch-node-accent" x="12" y="54" width="146" height="72" rx="6" />
-          <text class="arch-title" x="85" y="84" text-anchor="middle">Vue Frontend</text>
-          <text class="arch-sub" x="85" y="104" text-anchor="middle">Deployment form</text>
+        <div class="diagram-scroll">
+          <svg class="arch-svg" viewBox="0 0 700 180" role="img" aria-label="Deployment flow from Vue frontend through FastAPI validation and shared provisioner to AWS, GCP, and Azure">
+            <defs>
+              <marker id="arrow-ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 9 5 L 0 9 z" fill="var(--accent)" />
+              </marker>
+            </defs>
+            <rect class="arch-node-accent" x="12" y="54" width="146" height="72" rx="6" />
+            <text class="arch-title" x="85" y="84" text-anchor="middle">Vue Frontend</text>
+            <text class="arch-sub" x="85" y="104" text-anchor="middle">Deployment form</text>
 
-          <line class="arch-edge" x1="158" y1="90" x2="188" y2="90" marker-end="url(#arrow-ao)" />
+            <line class="arch-edge" x1="158" y1="90" x2="188" y2="90" marker-end="url(#arrow-ao)" />
 
-          <rect class="arch-node" x="194" y="54" width="154" height="72" rx="6" />
-          <text class="arch-title" x="271" y="84" text-anchor="middle">FastAPI</text>
-          <text class="arch-sub" x="271" y="104" text-anchor="middle">Input validation</text>
+            <rect class="arch-node" x="194" y="54" width="154" height="72" rx="6" />
+            <text class="arch-title" x="271" y="84" text-anchor="middle">FastAPI</text>
+            <text class="arch-sub" x="271" y="104" text-anchor="middle">Input validation</text>
 
-          <line class="arch-edge" x1="348" y1="90" x2="378" y2="90" marker-end="url(#arrow-ao)" />
+            <line class="arch-edge" x1="348" y1="90" x2="378" y2="90" marker-end="url(#arrow-ao)" />
 
-          <rect class="arch-node" x="384" y="54" width="154" height="72" rx="6" />
-          <text class="arch-title" x="461" y="84" text-anchor="middle">Provisioner</text>
-          <text class="arch-sub" x="461" y="104" text-anchor="middle">Shared workflow</text>
+            <rect class="arch-node" x="384" y="54" width="154" height="72" rx="6" />
+            <text class="arch-title" x="461" y="84" text-anchor="middle">Provisioner</text>
+            <text class="arch-sub" x="461" y="104" text-anchor="middle">Shared workflow</text>
 
-          <path class="arch-edge" d="M 538 90 C 562 90, 562 32, 584 32" marker-end="url(#arrow-ao)" />
-          <line class="arch-edge" x1="538" y1="90" x2="584" y2="90" marker-end="url(#arrow-ao)" />
-          <path class="arch-edge" d="M 538 90 C 562 90, 562 148, 584 148" marker-end="url(#arrow-ao)" />
+            <path class="arch-edge" d="M 538 90 C 562 90, 562 32, 584 32" marker-end="url(#arrow-ao)" />
+            <line class="arch-edge" x1="538" y1="90" x2="584" y2="90" marker-end="url(#arrow-ao)" />
+            <path class="arch-edge" d="M 538 90 C 562 90, 562 148, 584 148" marker-end="url(#arrow-ao)" />
 
-          <rect class="arch-node" x="590" y="10" width="98" height="44" rx="6" />
-          <text class="arch-title" x="639" y="36" text-anchor="middle">AWS</text>
+            <rect class="arch-node" x="590" y="10" width="98" height="44" rx="6" />
+            <text class="arch-title" x="639" y="36" text-anchor="middle">AWS</text>
 
-          <rect class="arch-node" x="590" y="68" width="98" height="44" rx="6" />
-          <text class="arch-title" x="639" y="94" text-anchor="middle">GCP</text>
+            <rect class="arch-node" x="590" y="68" width="98" height="44" rx="6" />
+            <text class="arch-title" x="639" y="94" text-anchor="middle">GCP</text>
 
-          <rect class="arch-node" x="590" y="126" width="98" height="44" rx="6" />
-          <text class="arch-title" x="639" y="152" text-anchor="middle">Azure</text>
-        </svg>
-        <figcaption>Deployment flow: unified Vue input collection, FastAPI schema validation, and cloud-specific configuration output.</figcaption>
+            <rect class="arch-node" x="590" y="126" width="98" height="44" rx="6" />
+            <text class="arch-title" x="639" y="152" text-anchor="middle">Azure</text>
+          </svg>
+        </div>
+
+        <ol class="arch-flow-mobile" aria-label="Deployment flow steps">
+          <li class="arch-flow-step is-entry"><strong>Vue Frontend</strong><span>Deployment form</span></li>
+          <li class="arch-flow-arrow" aria-hidden="true">↓</li>
+          <li class="arch-flow-step"><strong>FastAPI</strong><span>Input validation</span></li>
+          <li class="arch-flow-arrow" aria-hidden="true">↓</li>
+          <li class="arch-flow-step"><strong>Provisioner</strong><span>Shared workflow</span></li>
+          <li class="arch-flow-arrow" aria-hidden="true">↓</li>
+          <li class="arch-flow-step"><strong>Cloud Configs</strong><span>AWS · GCP · Azure</span></li>
+        </ol>
+
+        <figcaption>Deployment flow: Vue input form, FastAPI validation, and cloud-specific configuration output.</figcaption>
       </figure>
 
       <section class="case-section">
         <h2>Overview</h2>
-        <p>During my internship at Aortem Inc. (VenturSeed), I built FastAPI endpoints and a Vue frontend to standardize how Dart serverless functions are configured and deployed across multiple cloud targets.</p>
+        <p>During my internship at Aortem Inc. (VenturSeed), I built FastAPI endpoints and a Vue frontend to validate deployment inputs for Dart serverless functions across three cloud targets.</p>
       </section>
 
       <section class="case-section">
         <h2>Engineering details</h2>
         <ul class="case-list">
-          <li><strong>Vue frontend:</strong> Collected deployment parameters through a single structured form so developers do not maintain separate templates per provider.</li>
-          <li><strong>FastAPI validation layer:</strong> Validated deployment inputs up front before provisioning tasks ran, catching misconfigurations early.</li>
-          <li><strong>Shared provisioning workflow:</strong> Translated validated inputs into cloud-specific configurations for AWS, GCP, and Azure.</li>
+          <li><strong>Vue frontend:</strong> Collected deployment parameters through one structured form instead of separate per-provider templates.</li>
+          <li><strong>FastAPI validation:</strong> Checked deployment inputs up front before provisioning ran.</li>
+          <li><strong>Shared provisioning workflow:</strong> Generated cloud-specific configurations for AWS, GCP, and Azure from validated inputs.</li>
         </ul>
       </section>
 
@@ -195,6 +206,6 @@
     </footer>
   </div>
 
-  <script defer src="site.js?v=2026v1"></script>
+  <script defer src="site.js?v=2026v2"></script>
 </body>
 </html>
