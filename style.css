@@ -61,3 +61,19 @@ a:hover,summary:hover strong{text-decoration:underline}
 #sound,.spring,.plate,figure{background:#ededeb}
 .plate img{filter:grayscale(1)}
 #skills .skillgrid a:hover{text-decoration:underline}
+
+.hero{padding-block:clamp(24px,4vw,48px)}
+.hero h1{font-size:clamp(46px,7vw,104px);letter-spacing:-.075em;margin:0 0 12px}
+.hero p{font-size:clamp(17px,1.8vw,23px);margin-bottom:16px}
+.hero .resume{display:inline-block;margin-top:8px}
+#featured{padding-top:32px}
+.schematic,#lunar .schematic{transform:none;box-shadow:none;border:1px solid;background:transparent;margin:14px 0;max-width:none}
+.schematic figcaption{display:block;padding:8px 12px;border:0;border-bottom:1px solid;background:transparent}
+.schematic ol{display:flex;flex-wrap:wrap;align-items:center;gap:5px 12px;list-style:none;margin:0;padding:10px 12px;font:13px/1.4 Consolas,monospace}
+.schematic li+li::before{content:'→';margin-right:12px}
+.schematic dl{margin:0;padding:4px 12px}
+.schematic dl div{display:flex;justify-content:space-between;gap:12px;padding:6px 0}
+.schematic dd{margin:0;white-space:nowrap;font-weight:bold}
+.benchmark strong{font-size:32px;margin-right:6px}
+.benchmark small{display:block;text-transform:none;letter-spacing:0}
+.spring{display:block}

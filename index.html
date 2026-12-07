@@ -47,23 +47,20 @@
   <main id="top">
    <section class="hero">
     <div>
-     <small>
-      Atlanta, GA  /  Engineering + games
-     </small>
      <h1>
       Ajitesh Bankula
-      <span>
-       .
-      </span>
      </h1>
      <p>
-      I build full-stack tools and like figuring out what happens when someone actually tries to use them. That’s taken me from spoken GPS cues on iOS to cloud deployment tools and local AI.
+      I build backend systems and tools for people to use. I also make games.
      </p>
      <a class="button" href="#featured">
       See my work ↓
      </a>
      <a class="resume" href="resume.pdf">
       Résumé ↗
+     </a>
+     <a class="resume" href="https://github.com/ajiteshbankulaa">
+      GitHub ↗
      </a>
     </div>
    </section>
@@ -87,7 +84,38 @@
      </div>
      <div>
       <p>
-       I traced an inference request from the network interface to settlement. In an isolated AWS EKS test, the XDP filter dropped a median 1.16 million packets per second.
+       What happens between an inference request hitting the network and that job being settled? I built the pieces along that path, from a Linux packet filter to a job ledger.
+      </p>
+      <figure class="schematic">
+       <figcaption>
+        Request path
+       </figcaption>
+       <ol>
+        <li>
+         XDP filter
+        </li>
+        <li>
+         Go gateway
+        </li>
+        <li>
+         Kafka
+        </li>
+        <li>
+         Temporal
+        </li>
+        <li>
+         PostgreSQL ledger
+        </li>
+       </ol>
+      </figure>
+      <p class="benchmark">
+       <strong>
+        1.16M
+       </strong>
+       median drops/sec
+       <small>
+        Generic XDP on an isolated virtual Ethernet pair on an AWS EKS worker. Packet filter only.
+       </small>
       </p>
       <a href="#guard">
        See the request flow and benchmark ↓
@@ -107,6 +135,22 @@
       <p>
        I built the Vue form and FastAPI endpoints for configuring Dart serverless functions. A shared workflow handled provisioning across AWS, GCP, and Azure.
       </p>
+      <figure class="schematic">
+       <figcaption>
+        Deployment path
+       </figcaption>
+       <ol>
+        <li>
+         Vue form
+        </li>
+        <li>
+         FastAPI validation
+        </li>
+        <li>
+         AWS / GCP / Azure
+        </li>
+       </ol>
+      </figure>
       <a href="#aortem">
        See the deployment work ↓
       </a>
@@ -411,28 +455,6 @@
       <a href="https://github.com/ajiteshbankulaa/ebpf-inference-guard">
        Explore the project ↗
       </a>
-      <figure class="flow">
-       <figcaption>
-        How a request gets settled
-       </figcaption>
-       <ol>
-        <li>
-         XDP filter
-        </li>
-        <li>
-         Go signature and budget checks
-        </li>
-        <li>
-         Kafka verified job
-        </li>
-        <li>
-         Temporal workflow
-        </li>
-        <li>
-         FastAPI and PostgreSQL ledger
-        </li>
-       </ol>
-      </figure>
      </div>
     </details>
     <details id="diffusion">
@@ -489,22 +511,36 @@
       <a href="https://umbra-x.mbra.workers.dev/?intro=1">
        Explore the project ↗
       </a>
-      <figure>
-       <div class="plate">
-        <small>
-         Umbra-X / Terrain study
-        </small>
-        <img alt="Illustrative wireframe crater with two landing pads marked on its ridge" src="terrain.svg"/>
-        <i>
-         280 m apart
-        </i>
-       </div>
+      <figure class="schematic">
        <figcaption>
-        Shackleton Ridge
-        <a href="https://umbra-x.mbra.workers.dev/?intro=1">
-         Try Umbra-X ↗
-        </a>
+        Longest modeled Earth obstruction
        </figcaption>
+       <dl>
+        <div>
+         <dt>
+          Pad 481, original date
+         </dt>
+         <dd>
+          103.7 h
+         </dd>
+        </div>
+        <div>
+         <dt>
+          Pad 481, 48 hours later
+         </dt>
+         <dd>
+          55.7 h
+         </dd>
+        </div>
+        <div>
+         <dt>
+          Pad 479, same later date
+         </dt>
+         <dd>
+          4.8 h
+         </dd>
+        </div>
+       </dl>
       </figure>
      </div>
     </details>
@@ -605,7 +641,6 @@
      Games I make
     </h3>
     <article class="spring">
-     <img alt="Pixel art from A Million Years of Spring" loading="lazy" src="spring.png"/>
      <div>
       <small>
        Game poem / Bitsy
