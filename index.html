@@ -9,7 +9,7 @@
    Ajitesh Bankula — Selected work
   </title>
 <link href="style.css?v=fbb514a1d53e" rel="stylesheet"/>
-<script src="palette.js?v=cobalt1"></script><link href="notebook.css?v=5840905ae5" rel="stylesheet"/></head>
+<script src="palette.js?v=cobalt1"></script><link href="notebook.css?v=0f500f108b" rel="stylesheet"/></head>
 <body>
 <a class="skip" href="#top">
    Skip to work
@@ -51,33 +51,18 @@
        .
       </span>
 </h2>
-</div>
+<a class="all-work" href="projects.html#work">All projects</a></div>
 <article class="feature-row">
 <div>
 <small>
        Infrastructure / Go + eBPF
       </small>
-<h3>
-       Inference Guard
-      </h3>
+<h3><a href="inference-guard.html">Inference Guard</a></h3>
 </div>
 <div>
-<p>
-       What happens between an inference request hitting the network and that job being settled? I built the pieces along that path, from a Linux packet filter to a job ledger.
-      </p>
+<p>Following an inference request from the Linux kernel to a settled job.</p>
 
-<p class="benchmark">
-<strong>
-        1.16M
-       </strong>
-       median drops/sec
-       <small>
-        Generic XDP on an isolated virtual Ethernet pair on an AWS EKS worker. Packet filter only.
-       </small>
-</p>
-<a aria-label="See the request flow and benchmark" class="evidence-link" href="projects.html#guard">
-       Project details
-      </a>
+
 </div>
 </article>
 <article class="feature-row">
@@ -85,18 +70,11 @@
 <small>
        Full stack / Internship
       </small>
-<h3>
-       Aortem
-      </h3>
+<h3><a href="dart-cloud-functions.html">Aortem</a></h3>
 </div>
 <div>
-<p>
-       I built the Vue form and FastAPI endpoints for configuring Dart serverless functions. A shared workflow handled provisioning across AWS, GCP, and Azure.
-      </p>
+<p>A single deployment workflow for Dart functions across three clouds.</p>
 
-<a aria-label="See the deployment work" class="evidence-link" href="background.html#aortem">
-       Project details
-      </a>
 </div>
 </article>
 <article class="feature-row">
@@ -104,17 +82,11 @@
 <small>
        Full stack / HackRPI winner
       </small>
-<h3>
-       TrashCam
-      </h3>
+<h3><a href="trashcam.html">TrashCam</a></h3>
 </div>
 <div>
-<p>
-       Our HackRPI team built a waste-monitoring dashboard that paired UDP sensor readings with YOLOv8 detections. The system tracked objects across frames and refreshed the React dashboard every two seconds. We took first place overall.
-      </p>
-<a aria-label="See how TrashCam worked" class="evidence-link" href="projects.html#trash">
-       Project details
-      </a>
+<p>Camera detections and sensor readings in a live waste-monitoring dashboard.</p>
+
 </div>
 </article>
 </section>
