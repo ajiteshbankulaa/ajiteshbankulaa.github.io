@@ -57,3 +57,17 @@ main section,footer{padding-inline:clamp(20px,4.4vw,64px)}
 .standfirst{font-size:20px;color:var(--muted);margin-bottom:28px}
 .case-body p,.case-body figure{margin:16px 0}.catalog-entry{padding:18px 0;border-block-end:1px solid var(--line)}
 .site-index nav a[aria-current=location]{color:var(--spot)}
+
+/* Keep the index conversational and give reading actions one clear order. */
+.site-index{gap:17px}
+.site-index .brand{font-family:Consolas,monospace;letter-spacing:0}
+.site-index .index-note{border-block:1px solid var(--line);padding:14px 0;margin:0;font-size:14px}
+.site-index nav{margin:0;gap:3px}
+.site-index nav a{padding:6px 4px}
+.site-index nav a[aria-current]{background:none;color:var(--spot);font-weight:700}
+.site-index .index-utilities{margin-top:auto}
+.home-next{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;margin-top:22px}
+.home-next .next-projects{background:var(--ink);color:var(--paper);padding:7px 13px;text-decoration:none;border-radius:3px;font-size:14px;font-weight:700}
+.home-next .next-projects:hover{text-decoration:underline}
+.home-next .evidence-link{color:var(--spot)}
+@media(max-width:760px){.site-index{gap:8px}.site-index .index-note{display:none}.site-index .index-utilities{margin-top:0}}
