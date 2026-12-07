@@ -10,7 +10,7 @@
   <link href="style.css" rel="stylesheet"/>
  </head>
  <body>
-  <a class="skip" href="#skills">
+  <a class="skip" href="#featured">
    Skip to work
   </a>
   <header>
@@ -21,6 +21,9 @@
     Ajitesh Bankula
    </a>
    <nav aria-label="Main">
+    <a href="#featured">
+     Work
+    </a>
     <a href="#skills">
      Skills
     </a>
@@ -48,40 +51,103 @@
       Atlanta, GA  /  Engineering + games
      </small>
      <h1>
-      Ajitesh
-      <br/>
-      Bankula
+      Ajitesh Bankula
       <span>
        .
       </span>
      </h1>
      <p>
-      I’m usually working on two very different things. Lately that’s been figuring out what happens to an inference request after it hits a server, and building a neon-lit city you can walk around in.
+      I build full-stack tools and like figuring out what happens when someone actually tries to use them. That’s taken me from spoken GPS cues on iOS to cloud deployment tools and local AI.
      </p>
-     <a class="button" href="#skills">
-      Find a skill ↓
+     <a class="button" href="#featured">
+      See my work ↓
      </a>
      <a class="resume" href="resume.pdf">
       Résumé ↗
      </a>
     </div>
-    <figure>
-     <div class="plate">
+   </section>
+   <section id="featured">
+    <div class="sectiontitle">
+     <h2>
+      Featured work
+      <span>
+       .
+      </span>
+     </h2>
+    </div>
+    <article class="feature-row">
+     <div>
       <small>
-       Umbra-X / Terrain study
+       Accessibility / iOS
       </small>
-      <img alt="Illustrative wireframe crater with two landing pads marked on its ridge" src="terrain.svg"/>
-      <i>
-       280 m apart
-      </i>
+      <h3>
+       Soundscape
+      </h3>
      </div>
-     <figcaption>
-      Shackleton Ridge
-      <a href="#lunar">
-       Landing study ↗
+     <div>
+      <p>
+       A few buttons stayed in English after switching languages. I proposed using localization keys for those labels. In a separate PR, I added an opt-in spoken GPS accuracy check and a button to hear the current reading on demand.
+      </p>
+      <a href="#sound">
+       See the Soundscape changes ↓
       </a>
-     </figcaption>
-    </figure>
+     </div>
+    </article>
+    <article class="feature-row">
+     <div>
+      <small>
+       Full stack / Internship
+      </small>
+      <h3>
+       Aortem
+      </h3>
+     </div>
+     <div>
+      <p>
+       I built the Vue form and FastAPI endpoints for configuring Dart serverless functions. A shared workflow handled provisioning across AWS, GCP, and Azure.
+      </p>
+      <a href="#aortem">
+       See the deployment work ↓
+      </a>
+     </div>
+    </article>
+    <article class="feature-row">
+     <div>
+      <small>
+       Local AI / Windows
+      </small>
+      <h3>
+       Local Net
+      </h3>
+     </div>
+     <div>
+      <p>
+       I wanted a local model to have a workspace for a project’s files and conversations. Local Net puts chat, files, and a persistent agent in one place, with a browser dashboard and a Windows app window.
+      </p>
+      <a href="https://github.com/ajiteshbankulaa/local-net">
+       Read the code and run instructions ↗
+      </a>
+     </div>
+    </article>
+    <article class="feature-row">
+     <div>
+      <small>
+       Infrastructure / Go + eBPF
+      </small>
+      <h3>
+       Inference Guard
+      </h3>
+     </div>
+     <div>
+      <p>
+       I traced an inference request from the network interface to settlement. In an isolated AWS EKS test, the XDP filter dropped a median 1.16 million packets per second.
+      </p>
+      <a href="#guard">
+       See the request flow and benchmark ↓
+      </a>
+     </div>
+    </article>
    </section>
    <section id="skills">
     <div class="sectiontitle">
@@ -96,86 +162,111 @@
      </small>
     </div>
     <div class="skillgrid">
-     <a href="#guard">
-      <b>
-       Go · C · Linux / eBPF
-      </b>
-      <span>
-       Inference Guard ↘
-      </span>
-     </a>
-     <a href="#guard">
-      <b>
-       Redis · Kafka · PostgreSQL · Temporal
-      </b>
-      <span>
-       Inference Guard ↘
-      </span>
-     </a>
-     <a href="#diffusion">
-      <b>
-       Python · PyTorch · NumPy · OpenCV
-      </b>
-      <span>
-       RPI diffusion research ↘
-      </span>
-     </a>
-     <a href="#terraform">
-      <b>
-       Go · AWS SDK · Terraform
-      </b>
-      <span>
-       AWS Provider patch ↘
-      </span>
-     </a>
-     <a href="#dask">
-      <b>
-       Python · Kubernetes
-      </b>
-      <span>
-       Dask input validation ↘
-      </span>
-     </a>
-     <a href="#sound">
-      <b>
-       Accessibility · iOS localization
-      </b>
-      <span>
-       Soundscape ↘
-      </span>
-     </a>
-     <a href="#aortem">
-      <b>
-       FastAPI · Vue · AWS / GCP / Azure
-      </b>
-      <span>
-       Aortem ↘
-      </span>
-     </a>
-     <a href="#trash">
-      <b>
-       React · UDP · YOLOv8
-      </b>
-      <span>
-       TrashCam ↘
-      </span>
-     </a>
-     <a href="#mehr">
-      <b>
-       C++ · Unreal Engine 5
-      </b>
-      <span>
-       MEHR / Jan Arpan ↘
-      </span>
-     </a>
-     <a href="#handshake">
-      <b>
-       Docker · regression testing
-      </b>
-      <span>
-       Handshake ↘
-      </span>
-     </a>
+     <div class="skill-group">
+      <h3>
+       Full stack
+      </h3>
+      <a href="#aortem">
+       <b>
+        FastAPI · Vue · AWS / GCP / Azure
+       </b>
+       <span>
+        Aortem ↘
+       </span>
+      </a>
+      <a href="#trash">
+       <b>
+        React · UDP · YOLOv8
+       </b>
+       <span>
+        TrashCam ↘
+       </span>
+      </a>
+     </div>
+     <div class="skill-group">
+      <h3>
+       Accessibility &amp; mobile
+      </h3>
+      <a href="#sound">
+       <b>
+        Accessibility · iOS localization
+       </b>
+       <span>
+        Soundscape ↘
+       </span>
+      </a>
+     </div>
+     <div class="skill-group">
+      <h3>
+       AI &amp; evaluation
+      </h3>
+      <a href="#diffusion">
+       <b>
+        Python · PyTorch · NumPy · OpenCV
+       </b>
+       <span>
+        RPI diffusion research ↘
+       </span>
+      </a>
+      <a href="#handshake">
+       <b>
+        Docker · regression testing
+       </b>
+       <span>
+        Handshake ↘
+       </span>
+      </a>
+     </div>
+     <div class="skill-group">
+      <h3>
+       Infrastructure
+      </h3>
+      <a href="#guard">
+       <b>
+        Go · C · Linux / eBPF
+       </b>
+       <span>
+        Inference Guard ↘
+       </span>
+      </a>
+      <a href="#guard">
+       <b>
+        Redis · Kafka · PostgreSQL · Temporal
+       </b>
+       <span>
+        Inference Guard ↘
+       </span>
+      </a>
+      <a href="#terraform">
+       <b>
+        Go · AWS SDK · Terraform
+       </b>
+       <span>
+        AWS Provider patch ↘
+       </span>
+      </a>
+      <a href="#dask">
+       <b>
+        Python · Kubernetes
+       </b>
+       <span>
+        Dask input validation ↘
+       </span>
+      </a>
+     </div>
+     <div class="skill-group">
+      <h3>
+       Game development
+      </h3>
+      <a href="#mehr">
+       <b>
+        C++ · Unreal Engine 5
+       </b>
+       <span>
+        MEHR / Jan Arpan ↘
+       </span>
+      </a>
+     </div>
     </div>
    </section>
    <section id="source">
@@ -186,12 +277,6 @@
        .
       </span>
      </h2>
-     <span aria-hidden="true" class="bot">
-      <i>
-      </i>
-      <i>
-      </i>
-     </span>
     </div>
     <article id="sound">
      <small>
@@ -209,9 +294,21 @@
      <a href="https://github.com/soundscape-community/soundscape/pull/216">
       GPS accuracy PR ↗
      </a>
+     <small class="pr-status">
+      open
+     </small>
      <a href="https://github.com/soundscape-community/soundscape/pull/242">
       Localization PR ↗
      </a>
+     <small class="pr-status">
+      closed without merge
+     </small>
+     <figure class="soundshot">
+      <img alt="Soundscape screen with a button to check current GPS accuracy" loading="lazy" src="https://github.com/user-attachments/assets/aca1079c-811c-4b65-ab32-6894fb2500f2"/>
+      <figcaption>
+       Manual GPS accuracy check from PR #216
+      </figcaption>
+     </figure>
     </article>
     <div class="oss-pair">
      <article id="terraform">
@@ -252,12 +349,6 @@
        .
       </span>
      </h2>
-     <span aria-hidden="true" class="bot">
-      <i>
-      </i>
-      <i>
-      </i>
-     </span>
     </div>
     <div class="research">
      <div>
@@ -344,6 +435,28 @@
       <a href="https://github.com/ajiteshbankulaa/ebpf-inference-guard">
        Explore the project ↗
       </a>
+      <figure class="flow">
+       <figcaption>
+        How a request gets settled
+       </figcaption>
+       <ol>
+        <li>
+         XDP filter
+        </li>
+        <li>
+         Go signature and budget checks
+        </li>
+        <li>
+         Kafka verified job
+        </li>
+        <li>
+         Temporal workflow
+        </li>
+        <li>
+         FastAPI and PostgreSQL ledger
+        </li>
+       </ol>
+      </figure>
      </div>
     </details>
     <details id="diffusion">
@@ -400,6 +513,23 @@
       <a href="https://umbra-x.mbra.workers.dev/?intro=1">
        Explore the project ↗
       </a>
+      <figure>
+       <div class="plate">
+        <small>
+         Umbra-X / Terrain study
+        </small>
+        <img alt="Illustrative wireframe crater with two landing pads marked on its ridge" src="terrain.svg"/>
+        <i>
+         280 m apart
+        </i>
+       </div>
+       <figcaption>
+        Shackleton Ridge
+        <a href="https://umbra-x.mbra.workers.dev/?intro=1">
+         Try Umbra-X ↗
+        </a>
+       </figcaption>
+      </figure>
      </div>
     </details>
     <details id="trash">
