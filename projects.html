@@ -1,383 +1,280 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="Ajitesh Bankula’s software engineering, video diffusion research, lunar landing studies and independent games." name="description"/>
-<title>Projects — Ajitesh Bankula</title>
-<link href="style.css?v=fbb514a1d53e" rel="stylesheet"/>
-<script src="palette.js?v=cobalt1"></script><link href="notebook.css?v=0c0f2fa5e2" rel="stylesheet"/></head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Software engineering, systems infrastructure, ML research, and hackathon projects by Ajitesh Bankula." />
+  <title>Projects — Ajitesh Bankula</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="style.css?v=2026v1" />
+  <script src="palette.js?v=2026v1"></script>
+</head>
 <body>
-<a class="skip" href="#top">
-   Skip to work
-  </a>
-<header class="site-index">
-<a class="brand" href="./">
-    Ajitesh Bankula
-   </a>
-<p class="index-note">
-    Backend systems, game prototypes, and what I learned making them.
-   </p>
-<nav aria-label="Main"><a class="nav-item" href="./"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="4" y="0"></rect><rect fill="currentColor" height="1" width="1" x="5" y="0"></rect><rect fill="currentColor" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="2" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="currentColor" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="currentColor" height="1" width="1" x="2" y="3"></rect><rect fill="currentColor" height="1" width="1" x="3" y="3"></rect><rect fill="currentColor" height="1" width="1" x="4" y="3"></rect><rect fill="currentColor" height="1" width="1" x="5" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="currentColor" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="4" y="4"></rect><rect fill="currentColor" height="1" width="1" x="5" y="4"></rect><rect fill="currentColor" height="1" width="1" x="3" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="2" y="6"></rect><rect fill="currentColor" height="1" width="1" x="3" y="6"></rect><rect fill="currentColor" height="1" width="1" x="1" y="7"></rect><rect fill="currentColor" height="1" width="1" x="2" y="7"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect></svg>Home</a><a aria-current="page" class="nav-item" href="projects.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="1" y="1"></rect><rect fill="currentColor" height="1" width="1" x="2" y="1"></rect><rect fill="currentColor" height="1" width="1" x="3" y="1"></rect><rect fill="currentColor" height="1" width="1" x="4" y="1"></rect><rect fill="currentColor" height="1" width="1" x="5" y="1"></rect><rect fill="currentColor" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="8" y="1"></rect><rect fill="currentColor" height="1" width="1" x="1" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="8" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="currentColor" height="1" width="1" x="2" y="3"></rect><rect fill="currentColor" height="1" width="1" x="3" y="3"></rect><rect fill="currentColor" height="1" width="1" x="4" y="3"></rect><rect fill="currentColor" height="1" width="1" x="5" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="currentColor" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="8" y="3"></rect><rect fill="currentColor" height="1" width="1" x="1" y="5"></rect><rect fill="currentColor" height="1" width="1" x="2" y="5"></rect><rect fill="currentColor" height="1" width="1" x="3" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="5" y="5"></rect><rect fill="currentColor" height="1" width="1" x="6" y="5"></rect><rect fill="currentColor" height="1" width="1" x="7" y="5"></rect><rect fill="currentColor" height="1" width="1" x="8" y="5"></rect><rect fill="currentColor" height="1" width="1" x="1" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="6"></rect><rect fill="currentColor" height="1" width="1" x="8" y="6"></rect><rect fill="currentColor" height="1" width="1" x="1" y="7"></rect><rect fill="currentColor" height="1" width="1" x="2" y="7"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect><rect fill="currentColor" height="1" width="1" x="7" y="7"></rect><rect fill="currentColor" height="1" width="1" x="8" y="7"></rect></svg>Projects</a><a class="nav-item" href="contributions.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="2" y="0"></rect><rect fill="currentColor" height="1" width="1" x="3" y="0"></rect><rect fill="currentColor" height="1" width="1" x="6" y="0"></rect><rect fill="currentColor" height="1" width="1" x="7" y="0"></rect><rect fill="currentColor" height="1" width="1" x="2" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="2" y="2"></rect><rect fill="currentColor" height="1" width="1" x="3" y="2"></rect><rect fill="currentColor" height="1" width="1" x="6" y="2"></rect><rect fill="currentColor" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="3" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="currentColor" height="1" width="1" x="3" y="4"></rect><rect fill="currentColor" height="1" width="1" x="4" y="4"></rect><rect fill="currentColor" height="1" width="1" x="5" y="4"></rect><rect fill="currentColor" height="1" width="1" x="6" y="4"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="5" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="6"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect></svg>Open source</a><a class="nav-item" href="background.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="2" y="0"></rect><rect fill="currentColor" height="1" width="1" x="3" y="0"></rect><rect fill="currentColor" height="1" width="1" x="4" y="0"></rect><rect fill="currentColor" height="1" width="1" x="5" y="0"></rect><rect fill="currentColor" height="1" width="1" x="6" y="0"></rect><rect fill="currentColor" height="1" width="1" x="7" y="0"></rect><rect fill="currentColor" height="1" width="1" x="8" y="0"></rect><rect fill="currentColor" height="1" width="1" x="1" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="8" y="1"></rect><rect fill="currentColor" height="1" width="1" x="1" y="2"></rect><rect fill="currentColor" height="1" width="1" x="2" y="2"></rect><rect fill="currentColor" height="1" width="1" x="3" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="8" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="8" y="3"></rect><rect fill="currentColor" height="1" width="1" x="1" y="4"></rect><rect fill="currentColor" height="1" width="1" x="2" y="4"></rect><rect fill="currentColor" height="1" width="1" x="3" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="4"></rect><rect fill="currentColor" height="1" width="1" x="8" y="4"></rect><rect fill="currentColor" height="1" width="1" x="1" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="5"></rect><rect fill="currentColor" height="1" width="1" x="8" y="5"></rect><rect fill="currentColor" height="1" width="1" x="1" y="6"></rect><rect fill="currentColor" height="1" width="1" x="2" y="6"></rect><rect fill="currentColor" height="1" width="1" x="3" y="6"></rect><rect fill="currentColor" height="1" width="1" x="4" y="6"></rect><rect fill="currentColor" height="1" width="1" x="5" y="6"></rect><rect fill="currentColor" height="1" width="1" x="6" y="6"></rect><rect fill="currentColor" height="1" width="1" x="7" y="6"></rect><rect fill="currentColor" height="1" width="1" x="8" y="6"></rect><rect fill="currentColor" height="1" width="1" x="2" y="7"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect><rect fill="currentColor" height="1" width="1" x="7" y="7"></rect><rect fill="currentColor" height="1" width="1" x="8" y="7"></rect></svg>Experience &amp; RPI</a><a class="nav-item" href="outside.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="3" y="0"></rect><rect fill="currentColor" height="1" width="1" x="4" y="0"></rect><rect fill="currentColor" height="1" width="1" x="5" y="0"></rect><rect fill="currentColor" height="1" width="1" x="6" y="0"></rect><rect fill="currentColor" height="1" width="1" x="2" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="1" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="8" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="8" y="3"></rect><rect fill="currentColor" height="1" width="1" x="2" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="4"></rect><rect fill="currentColor" height="1" width="1" x="7" y="4"></rect><rect fill="currentColor" height="1" width="1" x="8" y="4"></rect><rect fill="currentColor" height="1" width="1" x="3" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="5" y="5"></rect><rect fill="currentColor" height="1" width="1" x="6" y="5"></rect><rect fill="currentColor" height="1" width="1" x="3" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="6"></rect><rect fill="currentColor" height="1" width="1" x="6" y="6"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect></svg>Outside work</a></nav>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<details class="appearance"><summary>Appearance</summary><div class="prefs"><label>Appearance<select id="mode"><option value="auto">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label><label>Ink<select id="ink"><option value="graphite">Graphite</option><option value="cobalt">Cobalt</option><option value="copper">Copper</option><option value="violet">Violet</option></select></label></div></details><div class="index-utilities">
-<a href="Ajitesh_Bankula_Internship_Resume.pdf">
-     Résumé
-    </a>
-<a href="https://github.com/ajiteshbankulaa">
-     GitHub
-    </a>
-<a href="#contact">
-     Contact
-    </a>
-</div></header>
-<main id="top"><section id="work">
-<div class="sectiontitle">
-<h2>
-      Selected work
-      <span>
-       .
-      </span>
-</h2>
-<small>
-      Engineering &amp; research
-     </small>
-</div>
-<details id="guard">
-<summary>
-<span>
-<small>
-        Systems · Go / C / Python
-       </small>
-<strong>
-        eBPF Inference Guard
-       </strong>
-</span>
-<span class="lead">
-       A packet’s route from the Linux kernel to a settled inference job.
-      </span>
-<b aria-hidden="true" class="plus">
-</b>
-</summary>
-<div class="notes">
-<p>
-       An XDP filter drops traffic at the network interface. The Go gateway checks each agent’s signature and token budget before publishing a verified job to Kafka. A Temporal workflow coordinates settlement in a FastAPI double-entry ledger backed by PostgreSQL.
-      </p>
-<p>
-       On an isolated virtual Ethernet pair on an AWS EKS worker, generic XDP dropped a median 1.16 million packets per second. The benchmark measures the packet filter alone.
-      </p>
-<a aria-label="Source code for ebpf-inference-guard" class="evidence-link" href="https://github.com/ajiteshbankulaa/ebpf-inference-guard">
-       Source
-      </a>
-<figure class="schematic">
-<figcaption>
-        Request path
-       </figcaption>
-<ol>
-<li>
-         XDP filter
-        </li>
-<li>
-         Go gateway
-        </li>
-<li>
-         Kafka
-        </li>
-<li>
-         Temporal
-        </li>
-<li>
-         PostgreSQL ledger
-        </li>
-</ol>
-</figure><p><a href="inference-guard.html">Inference Guard write-up</a></p></div>
-</details>
-<details id="diffusion">
-<summary>
-<span>
-<small>
-        Research · PyTorch / OpenCV
-       </small>
-<strong>
-        Video diffusion drift
-       </strong>
-</span>
-<span class="lead">
-       Keeping color and contrast steady across generated video.
-      </span>
-<b aria-hidden="true" class="plus">
-</b>
-</summary>
-<div class="notes">
-<p>
-       At RPI I measured eight frame-level metrics across 35 Stable Video Diffusion clips, 560 frames in total. I used NumPy activation traces and linear regression to derive a four-channel correction for the decoder.
-      </p>
-<p>
-       A PyTorch hook applied the correction at inference time. In this evaluation, saturation drift fell 74% and contrast drift fell 14%, with the model weights held fixed.
-      </p>
-<a aria-label="Explore the project" class="evidence-link" href="https://ajiteshbankulaa.github.io/BiasedSDVideoGeneration/">
-       Research archive
-      </a>
-</div>
-</details>
-<details id="lunar">
-<summary>
-<span>
-<small>
-        Space Apps · 3D visualization
-       </small>
-<strong>
-        Umbra-X
-       </strong>
-</span>
-<span class="lead">
-       What difference does moving a lunar landing pad 280 meters make?
-      </span>
-<b aria-hidden="true" class="plus">
-</b>
-</summary>
-<div class="notes">
-<p>
-       For the 2026 NASA Space Apps Challenge, our team built a browser tool to compare dates and pads against terrain, sunlight, Earth visibility and battery requirements.
-      </p>
-<p>
-       In the illustrated 15-day window, delaying the landing by 48 hours at Shackleton Ridge pad 481 reduced the longest modeled Earth obstruction from 103.7 to 55.7 hours. Moving to pad 479 at the later date brought it down to 4.8 hours.
-      </p>
-<a aria-label="Explore the project" class="evidence-link" href="https://umbra-x.mbra.workers.dev/?intro=1">
-       Demo
-      </a>
-<figure class="schematic">
-<figcaption>
-        Longest modeled Earth obstruction
-       </figcaption>
-<dl>
-<div>
-<dt>
-          Pad 481, original date
-         </dt>
-<dd>
-          103.7 h
-         </dd>
-</div>
-<div>
-<dt>
-          Pad 481, 48 hours later
-         </dt>
-<dd>
-          55.7 h
-         </dd>
-</div>
-<div>
-<dt>
-          Pad 479, same later date
-         </dt>
-<dd>
-          4.8 h
-         </dd>
-</div>
-</dl>
-</figure>
-</div>
-</details>
-<details id="trash">
-<summary>
-<span>
-<small>
-        HackRPI · First place overall, 2025
-       </small>
-<strong>
-        TrashCam
-       </strong>
-</span>
-<span class="lead">
-       Tracking discarded objects across camera frames.
-      </span>
-<b aria-hidden="true" class="plus">
-</b>
-</summary>
-<div class="notes">
-<p>
-       Our waste-monitoring system paired UDP sensor readings with YOLOv8 detections. Multi-frame tracking kept an object’s identity across successive observations.
-      </p>
-<p>
-       A FastAPI backend fed a React dashboard that refreshed every two seconds. The team took first place overall at HackRPI 2025.
-      </p>
-<a aria-label="Source code for TrashcamAjitesh" class="evidence-link" href="https://github.com/ajiteshbankulaa/TrashcamAjitesh">
-       Source
-      </a>
-<p><a href="trashcam.html">TrashCam write-up</a></p></div>
-</details>
-<details id="local">
-<summary>
-<span>
-<small>
-        Personal tools · Windows
-       </small>
-<strong>
-        Local Net
-       </strong>
-</span>
-<span class="lead">
-       A local model with a project workspace of its own.
-      </span>
-<b aria-hidden="true" class="plus">
-</b>
-</summary>
-<div class="notes">
-<p>
-       Local Net brings local chat, project files and a persistent personal agent into one workspace. It can run in a browser dashboard or a Windows app window.
-      </p>
-<p>
-       A Python harness provides the entry point. The project is available under the MIT license.
-      </p>
-<a aria-label="Source code for local-net" class="evidence-link" href="https://github.com/ajiteshbankulaa/local-net">
-       Source
-      </a>
-</div>
-</details>
-<article class="catalog-entry"><a href="dart-cloud-functions.html">Aortem</a><p>A single deployment workflow for Dart functions across three clouds.</p></article></section>
-<section id="skills">
-<div class="sectiontitle">
-<h1>
-      Find a skill
-      <span>
-       .
-      </span>
-</h1>
-<small>
-      Jump to where I used it ↓
-     </small>
-</div>
-<div class="skillgrid">
-<div class="skill-group">
-<h3>
-       Full stack
-      </h3>
-<a href="background.html#aortem">
-<b>
-        FastAPI · Vue · AWS / GCP / Azure
-       </b>
-<span>
-        Aortem ↘
-       </span>
-</a>
-<a href="#trash">
-<b>
-        React · UDP · YOLOv8
-       </b>
-<span>
-        TrashCam ↘
-       </span>
-</a>
-</div>
-<div class="skill-group">
-<h3>
-       Accessibility &amp; mobile
-      </h3>
-<a href="contributions.html#sound">
-<b>
-        Accessibility · iOS localization
-       </b>
-<span>
-        Soundscape ↘
-       </span>
-</a>
-</div>
-<div class="skill-group">
-<h3>
-       AI &amp; evaluation
-      </h3>
-<a href="#diffusion">
-<b>
-        Python · PyTorch · NumPy · OpenCV
-       </b>
-<span>
-        RPI diffusion research ↘
-       </span>
-</a>
-<a href="background.html#handshake">
-<b>
-        Docker · regression testing
-       </b>
-<span>
-        Handshake ↘
-       </span>
-</a>
-</div>
-<div class="skill-group">
-<h3>
-       Infrastructure
-      </h3>
-<a href="#guard">
-<b>
-        Go · C · Linux / eBPF
-       </b>
-<span>
-        Inference Guard ↘
-       </span>
-</a>
-<a href="#guard">
-<b>
-        Redis · Kafka · PostgreSQL · Temporal
-       </b>
-<span>
-        Inference Guard ↘
-       </span>
-</a>
-<a href="contributions.html#terraform">
-<b>
-        Go · AWS SDK · Terraform
-       </b>
-<span>
-        AWS Provider patch ↘
-       </span>
-</a>
-<a href="contributions.html#dask">
-<b>
-        Python · Kubernetes
-       </b>
-<span>
-        Dask input validation ↘
-       </span>
-</a>
-</div>
-<div class="skill-group">
-<h3>
-       Game development
-      </h3>
-<a href="outside.html#mehr">
-<b>
-        C++ · Unreal Engine 5
-       </b>
-<span>
-        MEHR / Jan Arpan ↘
-       </span>
-</a>
-</div>
-</div>
-</section>
-</main>
-<footer id="contact">
-<h2>
-    Get in touch
-    <span>
-     .
-    </span>
-</h2>
-<a href="mailto:ajiteshbankulawork@gmail.com">
-    ajiteshbankulawork@gmail.com ↗
-   </a>
-<p>
-<a href="https://github.com/ajiteshbankulaa/">
-     GitHub ↗
-    </a>
-<a href="https://www.linkedin.com/in/ajitesh-bankula-6175081a7/">
-     LinkedIn ↗
-    </a>
-</p>
-</footer>
-<script defer="" src="site.js?v=pages1">
-</script>
+  <aside class="sidebar" aria-label="Site navigation">
+    <div class="brand-row">
+      <a class="brand" href="index.html">Ajitesh Bankula</a>
+    </div>
+    <p class="sidebar-bio">Software engineer in Atlanta. UIUC MCS · RPI BS.</p>
+
+    <div class="theme-controls" role="group" aria-label="Theme and accent color">
+      <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <div class="ink-swatches">
+        <button type="button" class="ink-dot" data-ink-choice="cobalt" aria-label="Cobalt accent" aria-pressed="true"></button>
+        <button type="button" class="ink-dot" data-ink-choice="copper" aria-label="Copper accent" aria-pressed="false"></button>
+        <button type="button" class="ink-dot" data-ink-choice="violet" aria-label="Violet accent" aria-pressed="false"></button>
+        <button type="button" class="ink-dot" data-ink-choice="graphite" aria-label="Graphite accent" aria-pressed="false"></button>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav" aria-label="Primary">
+      <a class="nav-item" href="index.html"><svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 10 9"><rect fill="currentColor" height="1" width="1" x="4" y="0"/><rect fill="currentColor" height="1" width="1" x="5" y="0"/><rect fill="currentColor" height="1" width="1" x="3" y="1"/><rect fill="var(--spot)" height="1" width="1" x="4" y="1"/><rect fill="var(--spot)" height="1" width="1" x="5" y="1"/><rect fill="var(--spot)" height="1" width="1" x="6" y="1"/><rect fill="currentColor" height="1" width="1" x="2" y="2"/><rect fill="var(--spot)" height="1" width="1" x="3" y="2"/><rect fill="var(--spot)" height="1" width="1" x="4" y="2"/><rect fill="var(--spot)" height="1" width="1" x="5" y="2"/><rect fill="var(--spot)" height="1" width="1" x="6" y="2"/><rect fill="currentColor" height="1" width="1" x="7" y="2"/><rect fill="currentColor" height="1" width="1" x="1" y="3"/><rect fill="currentColor" height="1" width="1" x="2" y="3"/><rect fill="currentColor" height="1" width="1" x="3" y="3"/><rect fill="currentColor" height="1" width="1" x="4" y="3"/><rect fill="currentColor" height="1" width="1" x="5" y="3"/><rect fill="currentColor" height="1" width="1" x="6" y="3"/><rect fill="currentColor" height="1" width="1" x="7" y="3"/><rect fill="currentColor" height="1" width="1" x="4" y="4"/><rect fill="currentColor" height="1" width="1" x="5" y="4"/><rect fill="currentColor" height="1" width="1" x="3" y="5"/><rect fill="currentColor" height="1" width="1" x="4" y="5"/><rect fill="currentColor" height="1" width="1" x="2" y="6"/><rect fill="currentColor" height="1" width="1" x="3" y="6"/><rect fill="currentColor" height="1" width="1" x="1" y="7"/><rect fill="currentColor" height="1" width="1" x="2" y="7"/><rect fill="currentColor" height="1" width="1" x="3" y="7"/><rect fill="currentColor" height="1" width="1" x="4" y="7"/><rect fill="currentColor" height="1" width="1" x="5" y="7"/><rect fill="currentColor" height="1" width="1" x="6" y="7"/></svg>Home</a>
+      <a class="nav-item" href="projects.html" aria-current="page"><svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 10 9"><rect fill="currentColor" height="1" width="1" x="1" y="1"/><rect fill="currentColor" height="1" width="1" x="2" y="1"/><rect fill="currentColor" height="1" width="1" x="3" y="1"/><rect fill="currentColor" height="1" width="1" x="4" y="1"/><rect fill="currentColor" height="1" width="1" x="5" y="1"/><rect fill="currentColor" height="1" width="1" x="6" y="1"/><rect fill="currentColor" height="1" width="1" x="7" y="1"/><rect fill="currentColor" height="1" width="1" x="8" y="1"/><rect fill="currentColor" height="1" width="1" x="1" y="2"/><rect fill="var(--spot)" height="1" width="1" x="2" y="2"/><rect fill="var(--spot)" height="1" width="1" x="6" y="2"/><rect fill="var(--spot)" height="1" width="1" x="7" y="2"/><rect fill="currentColor" height="1" width="1" x="8" y="2"/><rect fill="currentColor" height="1" width="1" x="1" y="3"/><rect fill="currentColor" height="1" width="1" x="2" y="3"/><rect fill="currentColor" height="1" width="1" x="3" y="3"/><rect fill="currentColor" height="1" width="1" x="4" y="3"/><rect fill="currentColor" height="1" width="1" x="5" y="3"/><rect fill="currentColor" height="1" width="1" x="6" y="3"/><rect fill="currentColor" height="1" width="1" x="7" y="3"/><rect fill="currentColor" height="1" width="1" x="8" y="3"/><rect fill="currentColor" height="1" width="1" x="1" y="5"/><rect fill="currentColor" height="1" width="1" x="2" y="5"/><rect fill="currentColor" height="1" width="1" x="3" y="5"/><rect fill="currentColor" height="1" width="1" x="4" y="5"/><rect fill="currentColor" height="1" width="1" x="5" y="5"/><rect fill="currentColor" height="1" width="1" x="6" y="5"/><rect fill="currentColor" height="1" width="1" x="7" y="5"/><rect fill="currentColor" height="1" width="1" x="8" y="5"/><rect fill="currentColor" height="1" width="1" x="1" y="6"/><rect fill="var(--spot)" height="1" width="1" x="2" y="6"/><rect fill="var(--spot)" height="1" width="1" x="6" y="6"/><rect fill="var(--spot)" height="1" width="1" x="7" y="6"/><rect fill="currentColor" height="1" width="1" x="8" y="6"/><rect fill="currentColor" height="1" width="1" x="1" y="7"/><rect fill="currentColor" height="1" width="1" x="2" y="7"/><rect fill="currentColor" height="1" width="1" x="3" y="7"/><rect fill="currentColor" height="1" width="1" x="4" y="7"/><rect fill="currentColor" height="1" width="1" x="5" y="7"/><rect fill="currentColor" height="1" width="1" x="6" y="7"/><rect fill="currentColor" height="1" width="1" x="7" y="7"/><rect fill="currentColor" height="1" width="1" x="8" y="7"/></svg>Projects</a>
+      <a class="nav-item" href="contributions.html"><svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 10 9"><rect fill="currentColor" height="1" width="1" x="2" y="0"/><rect fill="currentColor" height="1" width="1" x="3" y="0"/><rect fill="currentColor" height="1" width="1" x="6" y="0"/><rect fill="currentColor" height="1" width="1" x="7" y="0"/><rect fill="currentColor" height="1" width="1" x="2" y="1"/><rect fill="var(--spot)" height="1" width="1" x="3" y="1"/><rect fill="var(--spot)" height="1" width="1" x="6" y="1"/><rect fill="currentColor" height="1" width="1" x="7" y="1"/><rect fill="currentColor" height="1" width="1" x="2" y="2"/><rect fill="currentColor" height="1" width="1" x="3" y="2"/><rect fill="currentColor" height="1" width="1" x="6" y="2"/><rect fill="currentColor" height="1" width="1" x="7" y="2"/><rect fill="currentColor" height="1" width="1" x="3" y="3"/><rect fill="currentColor" height="1" width="1" x="6" y="3"/><rect fill="currentColor" height="1" width="1" x="3" y="4"/><rect fill="currentColor" height="1" width="1" x="4" y="4"/><rect fill="currentColor" height="1" width="1" x="5" y="4"/><rect fill="currentColor" height="1" width="1" x="6" y="4"/><rect fill="currentColor" height="1" width="1" x="4" y="5"/><rect fill="currentColor" height="1" width="1" x="5" y="5"/><rect fill="currentColor" height="1" width="1" x="4" y="6"/><rect fill="var(--spot)" height="1" width="1" x="5" y="6"/><rect fill="currentColor" height="1" width="1" x="4" y="7"/><rect fill="currentColor" height="1" width="1" x="5" y="7"/></svg>Open Source</a>
+      <a class="nav-item" href="background.html"><svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 10 9"><rect fill="currentColor" height="1" width="1" x="2" y="0"/><rect fill="currentColor" height="1" width="1" x="3" y="0"/><rect fill="currentColor" height="1" width="1" x="4" y="0"/><rect fill="currentColor" height="1" width="1" x="5" y="0"/><rect fill="currentColor" height="1" width="1" x="6" y="0"/><rect fill="currentColor" height="1" width="1" x="7" y="0"/><rect fill="currentColor" height="1" width="1" x="8" y="0"/><rect fill="currentColor" height="1" width="1" x="1" y="1"/><rect fill="var(--spot)" height="1" width="1" x="2" y="1"/><rect fill="var(--spot)" height="1" width="1" x="3" y="1"/><rect fill="var(--spot)" height="1" width="1" x="4" y="1"/><rect fill="var(--spot)" height="1" width="1" x="5" y="1"/><rect fill="var(--spot)" height="1" width="1" x="6" y="1"/><rect fill="var(--spot)" height="1" width="1" x="7" y="1"/><rect fill="currentColor" height="1" width="1" x="8" y="1"/><rect fill="currentColor" height="1" width="1" x="1" y="2"/><rect fill="currentColor" height="1" width="1" x="2" y="2"/><rect fill="currentColor" height="1" width="1" x="3" y="2"/><rect fill="var(--spot)" height="1" width="1" x="4" y="2"/><rect fill="var(--spot)" height="1" width="1" x="5" y="2"/><rect fill="var(--spot)" height="1" width="1" x="6" y="2"/><rect fill="var(--spot)" height="1" width="1" x="7" y="2"/><rect fill="currentColor" height="1" width="1" x="8" y="2"/><rect fill="currentColor" height="1" width="1" x="1" y="3"/><rect fill="var(--spot)" height="1" width="1" x="2" y="3"/><rect fill="var(--spot)" height="1" width="1" x="3" y="3"/><rect fill="var(--spot)" height="1" width="1" x="4" y="3"/><rect fill="var(--spot)" height="1" width="1" x="5" y="3"/><rect fill="var(--spot)" height="1" width="1" x="6" y="3"/><rect fill="var(--spot)" height="1" width="1" x="7" y="3"/><rect fill="currentColor" height="1" width="1" x="8" y="3"/><rect fill="currentColor" height="1" width="1" x="1" y="4"/><rect fill="currentColor" height="1" width="1" x="2" y="4"/><rect fill="currentColor" height="1" width="1" x="3" y="4"/><rect fill="var(--spot)" height="1" width="1" x="4" y="4"/><rect fill="var(--spot)" height="1" width="1" x="5" y="4"/><rect fill="var(--spot)" height="1" width="1" x="6" y="4"/><rect fill="var(--spot)" height="1" width="1" x="7" y="4"/><rect fill="currentColor" height="1" width="1" x="8" y="4"/><rect fill="currentColor" height="1" width="1" x="1" y="5"/><rect fill="var(--spot)" height="1" width="1" x="2" y="5"/><rect fill="var(--spot)" height="1" width="1" x="3" y="5"/><rect fill="var(--spot)" height="1" width="1" x="4" y="5"/><rect fill="var(--spot)" height="1" width="1" x="5" y="5"/><rect fill="var(--spot)" height="1" width="1" x="6" y="5"/><rect fill="var(--spot)" height="1" width="1" x="7" y="5"/><rect fill="currentColor" height="1" width="1" x="8" y="5"/><rect fill="currentColor" height="1" width="1" x="1" y="6"/><rect fill="currentColor" height="1" width="1" x="2" y="6"/><rect fill="currentColor" height="1" width="1" x="3" y="6"/><rect fill="currentColor" height="1" width="1" x="4" y="6"/><rect fill="currentColor" height="1" width="1" x="5" y="6"/><rect fill="currentColor" height="1" width="1" x="6" y="6"/><rect fill="currentColor" height="1" width="1" x="7" y="6"/><rect fill="currentColor" height="1" width="1" x="8" y="6"/><rect fill="currentColor" height="1" width="1" x="2" y="7"/><rect fill="currentColor" height="1" width="1" x="3" y="7"/><rect fill="currentColor" height="1" width="1" x="4" y="7"/><rect fill="currentColor" height="1" width="1" x="5" y="7"/><rect fill="currentColor" height="1" width="1" x="6" y="7"/><rect fill="currentColor" height="1" width="1" x="7" y="7"/><rect fill="currentColor" height="1" width="1" x="8" y="7"/></svg>Experience</a>
+      <a class="nav-item" href="outside.html"><svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 10 9"><rect fill="currentColor" height="1" width="1" x="3" y="0"/><rect fill="currentColor" height="1" width="1" x="4" y="0"/><rect fill="currentColor" height="1" width="1" x="5" y="0"/><rect fill="currentColor" height="1" width="1" x="6" y="0"/><rect fill="currentColor" height="1" width="1" x="2" y="1"/><rect fill="var(--spot)" height="1" width="1" x="3" y="1"/><rect fill="var(--spot)" height="1" width="1" x="4" y="1"/><rect fill="var(--spot)" height="1" width="1" x="5" y="1"/><rect fill="var(--spot)" height="1" width="1" x="6" y="1"/><rect fill="currentColor" height="1" width="1" x="7" y="1"/><rect fill="currentColor" height="1" width="1" x="1" y="2"/><rect fill="var(--spot)" height="1" width="1" x="2" y="2"/><rect fill="var(--spot)" height="1" width="1" x="3" y="2"/><rect fill="var(--spot)" height="1" width="1" x="4" y="2"/><rect fill="var(--spot)" height="1" width="1" x="5" y="2"/><rect fill="var(--spot)" height="1" width="1" x="6" y="2"/><rect fill="var(--spot)" height="1" width="1" x="7" y="2"/><rect fill="currentColor" height="1" width="1" x="8" y="2"/><rect fill="currentColor" height="1" width="1" x="1" y="3"/><rect fill="var(--spot)" height="1" width="1" x="2" y="3"/><rect fill="var(--spot)" height="1" width="1" x="3" y="3"/><rect fill="var(--spot)" height="1" width="1" x="4" y="3"/><rect fill="var(--spot)" height="1" width="1" x="5" y="3"/><rect fill="currentColor" height="1" width="1" x="6" y="3"/><rect fill="var(--spot)" height="1" width="1" x="7" y="3"/><rect fill="currentColor" height="1" width="1" x="8" y="3"/><rect fill="currentColor" height="1" width="1" x="2" y="4"/><rect fill="var(--spot)" height="1" width="1" x="3" y="4"/><rect fill="var(--spot)" height="1" width="1" x="4" y="4"/><rect fill="var(--spot)" height="1" width="1" x="5" y="4"/><rect fill="var(--spot)" height="1" width="1" x="6" y="4"/><rect fill="currentColor" height="1" width="1" x="7" y="4"/><rect fill="currentColor" height="1" width="1" x="8" y="4"/><rect fill="currentColor" height="1" width="1" x="3" y="5"/><rect fill="currentColor" height="1" width="1" x="4" y="5"/><rect fill="currentColor" height="1" width="1" x="5" y="5"/><rect fill="currentColor" height="1" width="1" x="6" y="5"/><rect fill="currentColor" height="1" width="1" x="3" y="6"/><rect fill="var(--spot)" height="1" width="1" x="4" y="6"/><rect fill="var(--spot)" height="1" width="1" x="5" y="6"/><rect fill="currentColor" height="1" width="1" x="6" y="6"/><rect fill="currentColor" height="1" width="1" x="3" y="7"/><rect fill="currentColor" height="1" width="1" x="4" y="7"/><rect fill="currentColor" height="1" width="1" x="5" y="7"/><rect fill="currentColor" height="1" width="1" x="6" y="7"/></svg>About</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a href="Ajitesh_Bankula_Internship_Resume.pdf">Resume</a>
+      <a href="https://github.com/ajiteshbankulaa/">GitHub</a>
+      <a href="https://www.linkedin.com/in/ajitesh-bankula-6175081a7/">LinkedIn</a>
+      <a href="#contact">Email</a>
+    </div>
+  </aside>
+
+  <header class="mobile-bar">
+    <a class="brand" href="index.html">Ajitesh Bankula</a>
+    <div class="mobile-actions">
+      <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button type="button" class="ink-cycle-btn" data-ink-cycle aria-label="Cycle accent color">
+        <span class="ink-cycle-swatch" aria-hidden="true"></span>
+      </button>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+        Menu
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-nav" hidden>
+    <nav class="sidebar-nav" aria-label="Mobile navigation">
+      <a class="nav-item" href="index.html">Home</a>
+      <a class="nav-item" href="projects.html" aria-current="page">Projects</a>
+      <a class="nav-item" href="contributions.html">Open Source</a>
+      <a class="nav-item" href="background.html">Experience</a>
+      <a class="nav-item" href="outside.html">About</a>
+    </nav>
+    <div class="mobile-drawer-row">
+      <div class="ink-swatches" role="group" aria-label="Accent color">
+        <button type="button" class="ink-dot" data-ink-choice="cobalt" aria-label="Cobalt accent" aria-pressed="true"></button>
+        <button type="button" class="ink-dot" data-ink-choice="copper" aria-label="Copper accent" aria-pressed="false"></button>
+        <button type="button" class="ink-dot" data-ink-choice="violet" aria-label="Violet accent" aria-pressed="false"></button>
+        <button type="button" class="ink-dot" data-ink-choice="graphite" aria-label="Graphite accent" aria-pressed="false"></button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="Ajitesh_Bankula_Internship_Resume.pdf">Resume</a>
+        <a href="https://github.com/ajiteshbankulaa/">GitHub</a>
+        <a href="https://www.linkedin.com/in/ajitesh-bankula-6175081a7/">LinkedIn</a>
+        <a href="#contact">Email</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-shell">
+    <main id="main" class="page-container">
+      <section class="page-header" id="work">
+        <h1>Projects</h1>
+        <p class="page-lead">Selected systems infrastructure, ML research, full-stack applications, and developer tools.</p>
+      </section>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (6)</button>
+        <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false">Systems</button>
+        <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; Research</button>
+        <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full Stack</button>
+        <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Tools</button>
+      </div>
+
+      <section aria-label="Project list">
+        <div class="grid-2">
+          <article class="card project-card" id="guard" data-category="systems">
+            <div class="card-meta">
+              <span>2026</span>
+              <span>Systems</span>
+            </div>
+            <h2 class="card-title"><a href="inference-guard.html">eBPF Inference Guard</a></h2>
+            <p class="card-body">XDP kernel packet filter, Go signature &amp; token-budget gateway, Kafka, Temporal settlement workflow, and FastAPI double-entry PostgreSQL ledger. Generic XDP dropped 1.16M pps median on an isolated AWS EKS veth pair.</p>
+            <div class="tag-row">
+              <span class="tag">Go</span>
+              <span class="tag">C / eBPF</span>
+              <span class="tag">Kafka</span>
+              <span class="tag">Temporal</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <div class="card-links">
+              <a href="inference-guard.html">Write-up</a>
+              <a href="https://github.com/ajiteshbankulaa/ebpf-inference-guard">Source ↗</a>
+            </div>
+          </article>
+
+          <article class="card project-card" id="aortem" data-category="fullstack">
+            <div class="card-meta">
+              <span>2026</span>
+              <span>Internship</span>
+            </div>
+            <h2 class="card-title"><a href="dart-cloud-functions.html">Aortem Cloud Functions</a></h2>
+            <p class="card-body">FastAPI validation endpoints and a Vue deployment interface generating cloud-specific configurations for Dart serverless functions across AWS, GCP, and Azure.</p>
+            <div class="tag-row">
+              <span class="tag">FastAPI</span>
+              <span class="tag">Vue</span>
+              <span class="tag">AWS / GCP / Azure</span>
+            </div>
+            <div class="card-links">
+              <a href="dart-cloud-functions.html">Write-up</a>
+              <a href="background.html#aortem">Experience details</a>
+            </div>
+          </article>
+
+          <article class="card project-card" id="diffusion" data-category="ai">
+            <div class="card-meta">
+              <span>2025</span>
+              <span>RPI Research</span>
+            </div>
+            <h2 class="card-title"><a href="https://ajiteshbankulaa.github.io/BiasedSDVideoGeneration/">Video Diffusion Drift</a></h2>
+            <p class="card-body">Evaluated 8 frame metrics across 35 Stable Video Diffusion clips (560 frames) and built a 4-channel PyTorch decoder hook that cut saturation drift by 74% and contrast drift by 14% with fixed weights.</p>
+            <div class="tag-row">
+              <span class="tag">PyTorch</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">OpenCV</span>
+            </div>
+            <div class="card-links">
+              <a href="https://ajiteshbankulaa.github.io/BiasedSDVideoGeneration/">Research archive ↗</a>
+              <a href="background.html#rpi">RPI summary</a>
+            </div>
+          </article>
+
+          <article class="card project-card" id="trash" data-category="fullstack ai">
+            <div class="card-meta">
+              <span>2025</span>
+              <span>1st Place HackRPI</span>
+            </div>
+            <h2 class="card-title"><a href="trashcam.html">TrashCam</a></h2>
+            <p class="card-body">Waste-monitoring system pairing UDP sensor readings with multi-frame YOLOv8 object tracking, backed by FastAPI and a React dashboard refreshing every two seconds.</p>
+            <div class="tag-row">
+              <span class="tag">YOLOv8</span>
+              <span class="tag">UDP</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">React</span>
+            </div>
+            <div class="card-links">
+              <a href="trashcam.html">Write-up</a>
+              <a href="https://github.com/ajiteshbankulaa/TrashcamAjitesh">Source ↗</a>
+            </div>
+          </article>
+
+          <article class="card project-card" id="lunar" data-category="tools fullstack">
+            <div class="card-meta">
+              <span>2026</span>
+              <span>NASA Space Apps</span>
+            </div>
+            <h2 class="card-title"><a href="https://umbra-x.mbra.workers.dev/?intro=1">Umbra-X</a></h2>
+            <p class="card-body">Browser 3D visualization comparing lunar landing dates and Shackleton Ridge pads against terrain, sunlight, Earth visibility, and battery constraints—cutting modeled obstruction from 103.7h to 4.8h.</p>
+            <div class="tag-row">
+              <span class="tag">3D Visualization</span>
+              <span class="tag">Web</span>
+            </div>
+            <div class="card-links">
+              <a href="https://umbra-x.mbra.workers.dev/?intro=1">Live demo ↗</a>
+            </div>
+          </article>
+
+          <article class="card project-card" id="local" data-category="tools ai">
+            <div class="card-meta">
+              <span>2025</span>
+              <span>MIT License</span>
+            </div>
+            <h2 class="card-title"><a href="https://github.com/ajiteshbankulaa/local-net">Local Net</a></h2>
+            <p class="card-body">Self-hosted local LLM workspace combining chat, project files, and a persistent personal agent through a Python harness in either a browser dashboard or Windows app window.</p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Windows</span>
+              <span class="tag">Local LLM</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/ajiteshbankulaa/local-net">Source ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block" id="skills">
+        <div class="section-header">
+          <h2>Technical skills</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Systems &amp; infrastructure</h3>
+            <ul class="skill-list">
+              <li><span>Go, C, Linux / eBPF, XDP</span><a href="inference-guard.html">Inference Guard</a></li>
+              <li><span>Redis, Kafka, PostgreSQL, Temporal</span><a href="inference-guard.html">Inference Guard</a></li>
+              <li><span>Go, AWS SDK, Terraform</span><a href="contributions.html#terraform">AWS Provider</a></li>
+              <li><span>Python, Kubernetes</span><a href="contributions.html#dask">Dask Kubernetes</a></li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>AI &amp; evaluation</h3>
+            <ul class="skill-list">
+              <li><span>PyTorch, NumPy, OpenCV</span><a href="background.html#rpi">RPI Research</a></li>
+              <li><span>Docker, Regression Testing (Py / C++ / Go)</span><a href="background.html#handshake">Handshake</a></li>
+              <li><span>YOLOv8 Multi-Frame Tracking</span><a href="trashcam.html">TrashCam</a></li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Full stack</h3>
+            <ul class="skill-list">
+              <li><span>FastAPI, Vue, AWS / GCP / Azure</span><a href="dart-cloud-functions.html">Aortem</a></li>
+              <li><span>React, FastAPI, UDP Streams</span><a href="trashcam.html">TrashCam</a></li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Mobile, 3D &amp; game development</h3>
+            <ul class="skill-list">
+              <li><span>iOS Accessibility &amp; Localization</span><a href="contributions.html#sound">Soundscape</a></li>
+              <li><span>C++, Unreal Engine 5.8</span><a href="outside.html#mehr">MEHR</a></li>
+              <li><span>Python, Pygame</span><a href="outside.html#games">Dungeon Pong</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-inner">
+        <div class="footer-copy">
+          <h2>Get in touch</h2>
+          <p><a href="mailto:ajiteshbankulawork@gmail.com">ajiteshbankulawork@gmail.com</a></p>
+        </div>
+        <div class="footer-links">
+          <a href="Ajitesh_Bankula_Internship_Resume.pdf">Resume ↗</a>
+          <a href="https://github.com/ajiteshbankulaa/">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/ajitesh-bankula-6175081a7/">LinkedIn ↗</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script defer src="site.js?v=2026v1"></script>
 </body>
 </html>

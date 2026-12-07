@@ -1,75 +1,200 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="Ajitesh Bankula’s software engineering, video diffusion research, lunar landing studies and independent games." name="description"/>
-<title>Aortem — Ajitesh Bankula</title>
-<link href="style.css?v=fbb514a1d53e" rel="stylesheet"/>
-<script src="palette.js?v=cobalt1"></script><link href="notebook.css?v=0c0f2fa5e2" rel="stylesheet"/></head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Engineering case study: Aortem Dart cloud functions — FastAPI validation, Vue frontend, and multi-cloud provisioning." />
+  <title>Aortem Cloud Functions — Ajitesh Bankula</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="style.css?v=2026v1" />
+  <script src="palette.js?v=2026v1"></script>
+</head>
 <body>
-<a class="skip" href="#top">
-   Skip to work
-  </a>
-<header class="site-index">
-<a class="brand" href="./">
-    Ajitesh Bankula
-   </a>
-<p class="index-note">
-    Backend systems, game prototypes, and what I learned making them.
-   </p>
-<nav aria-label="Main"><a class="nav-item" href="./"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="4" y="0"></rect><rect fill="currentColor" height="1" width="1" x="5" y="0"></rect><rect fill="currentColor" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="2" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="currentColor" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="currentColor" height="1" width="1" x="2" y="3"></rect><rect fill="currentColor" height="1" width="1" x="3" y="3"></rect><rect fill="currentColor" height="1" width="1" x="4" y="3"></rect><rect fill="currentColor" height="1" width="1" x="5" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="currentColor" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="4" y="4"></rect><rect fill="currentColor" height="1" width="1" x="5" y="4"></rect><rect fill="currentColor" height="1" width="1" x="3" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="2" y="6"></rect><rect fill="currentColor" height="1" width="1" x="3" y="6"></rect><rect fill="currentColor" height="1" width="1" x="1" y="7"></rect><rect fill="currentColor" height="1" width="1" x="2" y="7"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect></svg>Home</a><a aria-current="location" class="nav-item" href="projects.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="1" y="1"></rect><rect fill="currentColor" height="1" width="1" x="2" y="1"></rect><rect fill="currentColor" height="1" width="1" x="3" y="1"></rect><rect fill="currentColor" height="1" width="1" x="4" y="1"></rect><rect fill="currentColor" height="1" width="1" x="5" y="1"></rect><rect fill="currentColor" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="8" y="1"></rect><rect fill="currentColor" height="1" width="1" x="1" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="8" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="currentColor" height="1" width="1" x="2" y="3"></rect><rect fill="currentColor" height="1" width="1" x="3" y="3"></rect><rect fill="currentColor" height="1" width="1" x="4" y="3"></rect><rect fill="currentColor" height="1" width="1" x="5" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="currentColor" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="8" y="3"></rect><rect fill="currentColor" height="1" width="1" x="1" y="5"></rect><rect fill="currentColor" height="1" width="1" x="2" y="5"></rect><rect fill="currentColor" height="1" width="1" x="3" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="5" y="5"></rect><rect fill="currentColor" height="1" width="1" x="6" y="5"></rect><rect fill="currentColor" height="1" width="1" x="7" y="5"></rect><rect fill="currentColor" height="1" width="1" x="8" y="5"></rect><rect fill="currentColor" height="1" width="1" x="1" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="6"></rect><rect fill="currentColor" height="1" width="1" x="8" y="6"></rect><rect fill="currentColor" height="1" width="1" x="1" y="7"></rect><rect fill="currentColor" height="1" width="1" x="2" y="7"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect><rect fill="currentColor" height="1" width="1" x="7" y="7"></rect><rect fill="currentColor" height="1" width="1" x="8" y="7"></rect></svg>Projects</a><a class="nav-item" href="contributions.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="2" y="0"></rect><rect fill="currentColor" height="1" width="1" x="3" y="0"></rect><rect fill="currentColor" height="1" width="1" x="6" y="0"></rect><rect fill="currentColor" height="1" width="1" x="7" y="0"></rect><rect fill="currentColor" height="1" width="1" x="2" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="2" y="2"></rect><rect fill="currentColor" height="1" width="1" x="3" y="2"></rect><rect fill="currentColor" height="1" width="1" x="6" y="2"></rect><rect fill="currentColor" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="3" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="currentColor" height="1" width="1" x="3" y="4"></rect><rect fill="currentColor" height="1" width="1" x="4" y="4"></rect><rect fill="currentColor" height="1" width="1" x="5" y="4"></rect><rect fill="currentColor" height="1" width="1" x="6" y="4"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="5" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="6"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect></svg>Open source</a><a class="nav-item" href="background.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="2" y="0"></rect><rect fill="currentColor" height="1" width="1" x="3" y="0"></rect><rect fill="currentColor" height="1" width="1" x="4" y="0"></rect><rect fill="currentColor" height="1" width="1" x="5" y="0"></rect><rect fill="currentColor" height="1" width="1" x="6" y="0"></rect><rect fill="currentColor" height="1" width="1" x="7" y="0"></rect><rect fill="currentColor" height="1" width="1" x="8" y="0"></rect><rect fill="currentColor" height="1" width="1" x="1" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="8" y="1"></rect><rect fill="currentColor" height="1" width="1" x="1" y="2"></rect><rect fill="currentColor" height="1" width="1" x="2" y="2"></rect><rect fill="currentColor" height="1" width="1" x="3" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="8" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="8" y="3"></rect><rect fill="currentColor" height="1" width="1" x="1" y="4"></rect><rect fill="currentColor" height="1" width="1" x="2" y="4"></rect><rect fill="currentColor" height="1" width="1" x="3" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="4"></rect><rect fill="currentColor" height="1" width="1" x="8" y="4"></rect><rect fill="currentColor" height="1" width="1" x="1" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="5"></rect><rect fill="currentColor" height="1" width="1" x="8" y="5"></rect><rect fill="currentColor" height="1" width="1" x="1" y="6"></rect><rect fill="currentColor" height="1" width="1" x="2" y="6"></rect><rect fill="currentColor" height="1" width="1" x="3" y="6"></rect><rect fill="currentColor" height="1" width="1" x="4" y="6"></rect><rect fill="currentColor" height="1" width="1" x="5" y="6"></rect><rect fill="currentColor" height="1" width="1" x="6" y="6"></rect><rect fill="currentColor" height="1" width="1" x="7" y="6"></rect><rect fill="currentColor" height="1" width="1" x="8" y="6"></rect><rect fill="currentColor" height="1" width="1" x="2" y="7"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect><rect fill="currentColor" height="1" width="1" x="7" y="7"></rect><rect fill="currentColor" height="1" width="1" x="8" y="7"></rect></svg>Experience &amp; RPI</a><a class="nav-item" href="outside.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="3" y="0"></rect><rect fill="currentColor" height="1" width="1" x="4" y="0"></rect><rect fill="currentColor" height="1" width="1" x="5" y="0"></rect><rect fill="currentColor" height="1" width="1" x="6" y="0"></rect><rect fill="currentColor" height="1" width="1" x="2" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="1" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="8" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="8" y="3"></rect><rect fill="currentColor" height="1" width="1" x="2" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="4"></rect><rect fill="currentColor" height="1" width="1" x="7" y="4"></rect><rect fill="currentColor" height="1" width="1" x="8" y="4"></rect><rect fill="currentColor" height="1" width="1" x="3" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="5" y="5"></rect><rect fill="currentColor" height="1" width="1" x="6" y="5"></rect><rect fill="currentColor" height="1" width="1" x="3" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="6"></rect><rect fill="currentColor" height="1" width="1" x="6" y="6"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect></svg>Outside work</a></nav>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<details class="appearance"><summary>Appearance</summary><div class="prefs"><label>Appearance<select id="mode"><option value="auto">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label><label>Ink<select id="ink"><option value="graphite">Graphite</option><option value="cobalt">Cobalt</option><option value="copper">Copper</option><option value="violet">Violet</option></select></label></div></details><div class="index-utilities">
-<a href="Ajitesh_Bankula_Internship_Resume.pdf">
-     Résumé
-    </a>
-<a href="https://github.com/ajiteshbankulaa">
-     GitHub
-    </a>
-<a href="#contact">
-     Contact
-    </a>
-</div></header>
-<main id="top"><section class="case-study"><a class="evidence-link" href="projects.html#work">All projects</a><h1>Aortem</h1><p class="standfirst">A single deployment workflow for Dart functions across three clouds.</p><div class="case-body"><p>
-       I built FastAPI endpoints and a Vue frontend to validate deployment inputs for Dart serverless functions. A shared provisioning workflow generated cloud-specific configurations for AWS, GCP and Azure.
-      </p><figure class="schematic">
-<figcaption>
-        Deployment path
-       </figcaption>
-<ol>
-<li>
-         Vue form
-        </li>
-<li>
-         FastAPI validation
-        </li>
-<li>
-         AWS / GCP / Azure
-        </li>
-</ol>
-</figure></div></section></main>
-<footer id="contact">
-<h2>
-    Get in touch
-    <span>
-     .
-    </span>
-</h2>
-<a href="mailto:ajiteshbankulawork@gmail.com">
-    ajiteshbankulawork@gmail.com ↗
-   </a>
-<p>
-<a href="https://github.com/ajiteshbankulaa/">
-     GitHub ↗
-    </a>
-<a href="https://www.linkedin.com/in/ajitesh-bankula-6175081a7/">
-     LinkedIn ↗
-    </a>
-</p>
-</footer>
-<script defer="" src="site.js?v=pages1">
-</script>
+  <aside class="sidebar" aria-label="Site navigation">
+    <div class="brand-row">
+      <a class="brand" href="index.html">Ajitesh Bankula</a>
+    </div>
+    <p class="sidebar-bio">Software engineer in Atlanta. UIUC MCS · RPI BS.</p>
+
+    <div class="theme-controls" role="group" aria-label="Theme and accent color">
+      <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <div class="ink-swatches">
+        <button type="button" class="ink-dot" data-ink-choice="cobalt" aria-label="Cobalt accent" aria-pressed="true"></button>
+        <button type="button" class="ink-dot" data-ink-choice="copper" aria-label="Copper accent" aria-pressed="false"></button>
+        <button type="button" class="ink-dot" data-ink-choice="violet" aria-label="Violet accent" aria-pressed="false"></button>
+        <button type="button" class="ink-dot" data-ink-choice="graphite" aria-label="Graphite accent" aria-pressed="false"></button>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav" aria-label="Primary">
+      <a class="nav-item" href="index.html"><svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 10 9"><rect fill="currentColor" height="1" width="1" x="4" y="0"/><rect fill="currentColor" height="1" width="1" x="5" y="0"/><rect fill="currentColor" height="1" width="1" x="3" y="1"/><rect fill="var(--spot)" height="1" width="1" x="4" y="1"/><rect fill="var(--spot)" height="1" width="1" x="5" y="1"/><rect fill="var(--spot)" height="1" width="1" x="6" y="1"/><rect fill="currentColor" height="1" width="1" x="2" y="2"/><rect fill="var(--spot)" height="1" width="1" x="3" y="2"/><rect fill="var(--spot)" height="1" width="1" x="4" y="2"/><rect fill="var(--spot)" height="1" width="1" x="5" y="2"/><rect fill="var(--spot)" height="1" width="1" x="6" y="2"/><rect fill="currentColor" height="1" width="1" x="7" y="2"/><rect fill="currentColor" height="1" width="1" x="1" y="3"/><rect fill="currentColor" height="1" width="1" x="2" y="3"/><rect fill="currentColor" height="1" width="1" x="3" y="3"/><rect fill="currentColor" height="1" width="1" x="4" y="3"/><rect fill="currentColor" height="1" width="1" x="5" y="3"/><rect fill="currentColor" height="1" width="1" x="6" y="3"/><rect fill="currentColor" height="1" width="1" x="7" y="3"/><rect fill="currentColor" height="1" width="1" x="4" y="4"/><rect fill="currentColor" height="1" width="1" x="5" y="4"/><rect fill="currentColor" height="1" width="1" x="3" y="5"/><rect fill="currentColor" height="1" width="1" x="4" y="5"/><rect fill="currentColor" height="1" width="1" x="2" y="6"/><rect fill="currentColor" height="1" width="1" x="3" y="6"/><rect fill="currentColor" height="1" width="1" x="1" y="7"/><rect fill="currentColor" height="1" width="1" x="2" y="7"/><rect fill="currentColor" height="1" width="1" x="3" y="7"/><rect fill="currentColor" height="1" width="1" x="4" y="7"/><rect fill="currentColor" height="1" width="1" x="5" y="7"/><rect fill="currentColor" height="1" width="1" x="6" y="7"/></svg>Home</a>
+      <a class="nav-item" href="projects.html" aria-current="page"><svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 10 9"><rect fill="currentColor" height="1" width="1" x="1" y="1"/><rect fill="currentColor" height="1" width="1" x="2" y="1"/><rect fill="currentColor" height="1" width="1" x="3" y="1"/><rect fill="currentColor" height="1" width="1" x="4" y="1"/><rect fill="currentColor" height="1" width="1" x="5" y="1"/><rect fill="currentColor" height="1" width="1" x="6" y="1"/><rect fill="currentColor" height="1" width="1" x="7" y="1"/><rect fill="currentColor" height="1" width="1" x="8" y="1"/><rect fill="currentColor" height="1" width="1" x="1" y="2"/><rect fill="var(--spot)" height="1" width="1" x="2" y="2"/><rect fill="var(--spot)" height="1" width="1" x="6" y="2"/><rect fill="var(--spot)" height="1" width="1" x="7" y="2"/><rect fill="currentColor" height="1" width="1" x="8" y="2"/><rect fill="currentColor" height="1" width="1" x="1" y="3"/><rect fill="currentColor" height="1" width="1" x="2" y="3"/><rect fill="currentColor" height="1" width="1" x="3" y="3"/><rect fill="currentColor" height="1" width="1" x="4" y="3"/><rect fill="currentColor" height="1" width="1" x="5" y="3"/><rect fill="currentColor" height="1" width="1" x="6" y="3"/><rect fill="currentColor" height="1" width="1" x="7" y="3"/><rect fill="currentColor" height="1" width="1" x="8" y="3"/><rect fill="currentColor" height="1" width="1" x="1" y="5"/><rect fill="currentColor" height="1" width="1" x="2" y="5"/><rect fill="currentColor" height="1" width="1" x="3" y="5"/><rect fill="currentColor" height="1" width="1" x="4" y="5"/><rect fill="currentColor" height="1" width="1" x="5" y="5"/><rect fill="currentColor" height="1" width="1" x="6" y="5"/><rect fill="currentColor" height="1" width="1" x="7" y="5"/><rect fill="currentColor" height="1" width="1" x="8" y="5"/><rect fill="currentColor" height="1" width="1" x="1" y="6"/><rect fill="var(--spot)" height="1" width="1" x="2" y="6"/><rect fill="var(--spot)" height="1" width="1" x="6" y="6"/><rect fill="var(--spot)" height="1" width="1" x="7" y="6"/><rect fill="currentColor" height="1" width="1" x="8" y="6"/><rect fill="currentColor" height="1" width="1" x="1" y="7"/><rect fill="currentColor" height="1" width="1" x="2" y="7"/><rect fill="currentColor" height="1" width="1" x="3" y="7"/><rect fill="currentColor" height="1" width="1" x="4" y="7"/><rect fill="currentColor" height="1" width="1" x="5" y="7"/><rect fill="currentColor" height="1" width="1" x="6" y="7"/><rect fill="currentColor" height="1" width="1" x="7" y="7"/><rect fill="currentColor" height="1" width="1" x="8" y="7"/></svg>Projects</a>
+      <a class="nav-item" href="contributions.html"><svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 10 9"><rect fill="currentColor" height="1" width="1" x="2" y="0"/><rect fill="currentColor" height="1" width="1" x="3" y="0"/><rect fill="currentColor" height="1" width="1" x="6" y="0"/><rect fill="currentColor" height="1" width="1" x="7" y="0"/><rect fill="currentColor" height="1" width="1" x="2" y="1"/><rect fill="var(--spot)" height="1" width="1" x="3" y="1"/><rect fill="var(--spot)" height="1" width="1" x="6" y="1"/><rect fill="currentColor" height="1" width="1" x="7" y="1"/><rect fill="currentColor" height="1" width="1" x="2" y="2"/><rect fill="currentColor" height="1" width="1" x="3" y="2"/><rect fill="currentColor" height="1" width="1" x="6" y="2"/><rect fill="currentColor" height="1" width="1" x="7" y="2"/><rect fill="currentColor" height="1" width="1" x="3" y="3"/><rect fill="currentColor" height="1" width="1" x="6" y="3"/><rect fill="currentColor" height="1" width="1" x="3" y="4"/><rect fill="currentColor" height="1" width="1" x="4" y="4"/><rect fill="currentColor" height="1" width="1" x="5" y="4"/><rect fill="currentColor" height="1" width="1" x="6" y="4"/><rect fill="currentColor" height="1" width="1" x="4" y="5"/><rect fill="currentColor" height="1" width="1" x="5" y="5"/><rect fill="currentColor" height="1" width="1" x="4" y="6"/><rect fill="var(--spot)" height="1" width="1" x="5" y="6"/><rect fill="currentColor" height="1" width="1" x="4" y="7"/><rect fill="currentColor" height="1" width="1" x="5" y="7"/></svg>Open Source</a>
+      <a class="nav-item" href="background.html"><svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 10 9"><rect fill="currentColor" height="1" width="1" x="2" y="0"/><rect fill="currentColor" height="1" width="1" x="3" y="0"/><rect fill="currentColor" height="1" width="1" x="4" y="0"/><rect fill="currentColor" height="1" width="1" x="5" y="0"/><rect fill="currentColor" height="1" width="1" x="6" y="0"/><rect fill="currentColor" height="1" width="1" x="7" y="0"/><rect fill="currentColor" height="1" width="1" x="8" y="0"/><rect fill="currentColor" height="1" width="1" x="1" y="1"/><rect fill="var(--spot)" height="1" width="1" x="2" y="1"/><rect fill="var(--spot)" height="1" width="1" x="3" y="1"/><rect fill="var(--spot)" height="1" width="1" x="4" y="1"/><rect fill="var(--spot)" height="1" width="1" x="5" y="1"/><rect fill="var(--spot)" height="1" width="1" x="6" y="1"/><rect fill="var(--spot)" height="1" width="1" x="7" y="1"/><rect fill="currentColor" height="1" width="1" x="8" y="1"/><rect fill="currentColor" height="1" width="1" x="1" y="2"/><rect fill="currentColor" height="1" width="1" x="2" y="2"/><rect fill="currentColor" height="1" width="1" x="3" y="2"/><rect fill="var(--spot)" height="1" width="1" x="4" y="2"/><rect fill="var(--spot)" height="1" width="1" x="5" y="2"/><rect fill="var(--spot)" height="1" width="1" x="6" y="2"/><rect fill="var(--spot)" height="1" width="1" x="7" y="2"/><rect fill="currentColor" height="1" width="1" x="8" y="2"/><rect fill="currentColor" height="1" width="1" x="1" y="3"/><rect fill="var(--spot)" height="1" width="1" x="2" y="3"/><rect fill="var(--spot)" height="1" width="1" x="3" y="3"/><rect fill="var(--spot)" height="1" width="1" x="4" y="3"/><rect fill="var(--spot)" height="1" width="1" x="5" y="3"/><rect fill="var(--spot)" height="1" width="1" x="6" y="3"/><rect fill="var(--spot)" height="1" width="1" x="7" y="3"/><rect fill="currentColor" height="1" width="1" x="8" y="3"/><rect fill="currentColor" height="1" width="1" x="1" y="4"/><rect fill="currentColor" height="1" width="1" x="2" y="4"/><rect fill="currentColor" height="1" width="1" x="3" y="4"/><rect fill="var(--spot)" height="1" width="1" x="4" y="4"/><rect fill="var(--spot)" height="1" width="1" x="5" y="4"/><rect fill="var(--spot)" height="1" width="1" x="6" y="4"/><rect fill="var(--spot)" height="1" width="1" x="7" y="4"/><rect fill="currentColor" height="1" width="1" x="8" y="4"/><rect fill="currentColor" height="1" width="1" x="1" y="5"/><rect fill="var(--spot)" height="1" width="1" x="2" y="5"/><rect fill="var(--spot)" height="1" width="1" x="3" y="5"/><rect fill="var(--spot)" height="1" width="1" x="4" y="5"/><rect fill="var(--spot)" height="1" width="1" x="5" y="5"/><rect fill="var(--spot)" height="1" width="1" x="6" y="5"/><rect fill="var(--spot)" height="1" width="1" x="7" y="5"/><rect fill="currentColor" height="1" width="1" x="8" y="5"/><rect fill="currentColor" height="1" width="1" x="1" y="6"/><rect fill="currentColor" height="1" width="1" x="2" y="6"/><rect fill="currentColor" height="1" width="1" x="3" y="6"/><rect fill="currentColor" height="1" width="1" x="4" y="6"/><rect fill="currentColor" height="1" width="1" x="5" y="6"/><rect fill="currentColor" height="1" width="1" x="6" y="6"/><rect fill="currentColor" height="1" width="1" x="7" y="6"/><rect fill="currentColor" height="1" width="1" x="8" y="6"/><rect fill="currentColor" height="1" width="1" x="2" y="7"/><rect fill="currentColor" height="1" width="1" x="3" y="7"/><rect fill="currentColor" height="1" width="1" x="4" y="7"/><rect fill="currentColor" height="1" width="1" x="5" y="7"/><rect fill="currentColor" height="1" width="1" x="6" y="7"/><rect fill="currentColor" height="1" width="1" x="7" y="7"/><rect fill="currentColor" height="1" width="1" x="8" y="7"/></svg>Experience</a>
+      <a class="nav-item" href="outside.html"><svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 10 9"><rect fill="currentColor" height="1" width="1" x="3" y="0"/><rect fill="currentColor" height="1" width="1" x="4" y="0"/><rect fill="currentColor" height="1" width="1" x="5" y="0"/><rect fill="currentColor" height="1" width="1" x="6" y="0"/><rect fill="currentColor" height="1" width="1" x="2" y="1"/><rect fill="var(--spot)" height="1" width="1" x="3" y="1"/><rect fill="var(--spot)" height="1" width="1" x="4" y="1"/><rect fill="var(--spot)" height="1" width="1" x="5" y="1"/><rect fill="var(--spot)" height="1" width="1" x="6" y="1"/><rect fill="currentColor" height="1" width="1" x="7" y="1"/><rect fill="currentColor" height="1" width="1" x="1" y="2"/><rect fill="var(--spot)" height="1" width="1" x="2" y="2"/><rect fill="var(--spot)" height="1" width="1" x="3" y="2"/><rect fill="var(--spot)" height="1" width="1" x="4" y="2"/><rect fill="var(--spot)" height="1" width="1" x="5" y="2"/><rect fill="var(--spot)" height="1" width="1" x="6" y="2"/><rect fill="var(--spot)" height="1" width="1" x="7" y="2"/><rect fill="currentColor" height="1" width="1" x="8" y="2"/><rect fill="currentColor" height="1" width="1" x="1" y="3"/><rect fill="var(--spot)" height="1" width="1" x="2" y="3"/><rect fill="var(--spot)" height="1" width="1" x="3" y="3"/><rect fill="var(--spot)" height="1" width="1" x="4" y="3"/><rect fill="var(--spot)" height="1" width="1" x="5" y="3"/><rect fill="currentColor" height="1" width="1" x="6" y="3"/><rect fill="var(--spot)" height="1" width="1" x="7" y="3"/><rect fill="currentColor" height="1" width="1" x="8" y="3"/><rect fill="currentColor" height="1" width="1" x="2" y="4"/><rect fill="var(--spot)" height="1" width="1" x="3" y="4"/><rect fill="var(--spot)" height="1" width="1" x="4" y="4"/><rect fill="var(--spot)" height="1" width="1" x="5" y="4"/><rect fill="var(--spot)" height="1" width="1" x="6" y="4"/><rect fill="currentColor" height="1" width="1" x="7" y="4"/><rect fill="currentColor" height="1" width="1" x="8" y="4"/><rect fill="currentColor" height="1" width="1" x="3" y="5"/><rect fill="currentColor" height="1" width="1" x="4" y="5"/><rect fill="currentColor" height="1" width="1" x="5" y="5"/><rect fill="currentColor" height="1" width="1" x="6" y="5"/><rect fill="currentColor" height="1" width="1" x="3" y="6"/><rect fill="var(--spot)" height="1" width="1" x="4" y="6"/><rect fill="var(--spot)" height="1" width="1" x="5" y="6"/><rect fill="currentColor" height="1" width="1" x="6" y="6"/><rect fill="currentColor" height="1" width="1" x="3" y="7"/><rect fill="currentColor" height="1" width="1" x="4" y="7"/><rect fill="currentColor" height="1" width="1" x="5" y="7"/><rect fill="currentColor" height="1" width="1" x="6" y="7"/></svg>About</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a href="Ajitesh_Bankula_Internship_Resume.pdf">Resume</a>
+      <a href="https://github.com/ajiteshbankulaa/">GitHub</a>
+      <a href="https://www.linkedin.com/in/ajitesh-bankula-6175081a7/">LinkedIn</a>
+      <a href="#contact">Email</a>
+    </div>
+  </aside>
+
+  <header class="mobile-bar">
+    <a class="brand" href="index.html">Ajitesh Bankula</a>
+    <div class="mobile-actions">
+      <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button type="button" class="ink-cycle-btn" data-ink-cycle aria-label="Cycle accent color">
+        <span class="ink-cycle-swatch" aria-hidden="true"></span>
+      </button>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+        Menu
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-nav" hidden>
+    <nav class="sidebar-nav" aria-label="Mobile navigation">
+      <a class="nav-item" href="index.html">Home</a>
+      <a class="nav-item" href="projects.html" aria-current="page">Projects</a>
+      <a class="nav-item" href="contributions.html">Open Source</a>
+      <a class="nav-item" href="background.html">Experience</a>
+      <a class="nav-item" href="outside.html">About</a>
+    </nav>
+    <div class="mobile-drawer-row">
+      <div class="ink-swatches" role="group" aria-label="Accent color">
+        <button type="button" class="ink-dot" data-ink-choice="cobalt" aria-label="Cobalt accent" aria-pressed="true"></button>
+        <button type="button" class="ink-dot" data-ink-choice="copper" aria-label="Copper accent" aria-pressed="false"></button>
+        <button type="button" class="ink-dot" data-ink-choice="violet" aria-label="Violet accent" aria-pressed="false"></button>
+        <button type="button" class="ink-dot" data-ink-choice="graphite" aria-label="Graphite accent" aria-pressed="false"></button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="Ajitesh_Bankula_Internship_Resume.pdf">Resume</a>
+        <a href="https://github.com/ajiteshbankulaa/">GitHub</a>
+        <a href="https://www.linkedin.com/in/ajitesh-bankula-6175081a7/">LinkedIn</a>
+        <a href="#contact">Email</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-shell">
+    <main id="main" class="page-container">
+      <a class="breadcrumb" href="projects.html">← All projects</a>
+
+      <section class="page-header">
+        <h1>Aortem Cloud Functions</h1>
+        <p class="page-lead">A single deployment workflow for Dart serverless functions across three cloud providers.</p>
+
+        <div class="meta-strip">
+          <div class="meta-item">
+            <span class="meta-label">Period</span>
+            <span class="meta-value mono">Mar–Apr 2026</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Role</span>
+            <span class="meta-value">Software Engineering Intern · Aortem Inc.</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Background</span>
+            <a href="background.html#aortem">Experience entry</a>
+          </div>
+        </div>
+      </section>
+
+      <figure class="diagram-card">
+        <svg class="arch-svg" viewBox="0 0 700 180" role="img" aria-label="Deployment flow from Vue frontend through FastAPI validation and shared provisioner to AWS, GCP, and Azure">
+          <defs>
+            <marker id="arrow-ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 9 5 L 0 9 z" fill="var(--accent)" />
+            </marker>
+          </defs>
+          <rect class="arch-node-accent" x="12" y="54" width="146" height="72" rx="6" />
+          <text class="arch-title" x="85" y="84" text-anchor="middle">Vue Frontend</text>
+          <text class="arch-sub" x="85" y="104" text-anchor="middle">Deployment form</text>
+
+          <line class="arch-edge" x1="158" y1="90" x2="188" y2="90" marker-end="url(#arrow-ao)" />
+
+          <rect class="arch-node" x="194" y="54" width="154" height="72" rx="6" />
+          <text class="arch-title" x="271" y="84" text-anchor="middle">FastAPI</text>
+          <text class="arch-sub" x="271" y="104" text-anchor="middle">Input validation</text>
+
+          <line class="arch-edge" x1="348" y1="90" x2="378" y2="90" marker-end="url(#arrow-ao)" />
+
+          <rect class="arch-node" x="384" y="54" width="154" height="72" rx="6" />
+          <text class="arch-title" x="461" y="84" text-anchor="middle">Provisioner</text>
+          <text class="arch-sub" x="461" y="104" text-anchor="middle">Shared workflow</text>
+
+          <path class="arch-edge" d="M 538 90 C 562 90, 562 32, 584 32" marker-end="url(#arrow-ao)" />
+          <line class="arch-edge" x1="538" y1="90" x2="584" y2="90" marker-end="url(#arrow-ao)" />
+          <path class="arch-edge" d="M 538 90 C 562 90, 562 148, 584 148" marker-end="url(#arrow-ao)" />
+
+          <rect class="arch-node" x="590" y="10" width="98" height="44" rx="6" />
+          <text class="arch-title" x="639" y="36" text-anchor="middle">AWS</text>
+
+          <rect class="arch-node" x="590" y="68" width="98" height="44" rx="6" />
+          <text class="arch-title" x="639" y="94" text-anchor="middle">GCP</text>
+
+          <rect class="arch-node" x="590" y="126" width="98" height="44" rx="6" />
+          <text class="arch-title" x="639" y="152" text-anchor="middle">Azure</text>
+        </svg>
+        <figcaption>Deployment flow: unified Vue input collection, FastAPI schema validation, and cloud-specific configuration output.</figcaption>
+      </figure>
+
+      <section class="case-section">
+        <h2>Overview</h2>
+        <p>During my internship at Aortem Inc. (VenturSeed), I built FastAPI endpoints and a Vue frontend to standardize how Dart serverless functions are configured and deployed across multiple cloud targets.</p>
+      </section>
+
+      <section class="case-section">
+        <h2>Engineering details</h2>
+        <ul class="case-list">
+          <li><strong>Vue frontend:</strong> Collected deployment parameters through a single structured form so developers do not maintain separate templates per provider.</li>
+          <li><strong>FastAPI validation layer:</strong> Validated deployment inputs up front before provisioning tasks ran, catching misconfigurations early.</li>
+          <li><strong>Shared provisioning workflow:</strong> Translated validated inputs into cloud-specific configurations for AWS, GCP, and Azure.</li>
+        </ul>
+      </section>
+
+      <section class="case-section">
+        <h2>Tech stack</h2>
+        <div class="tag-row">
+          <span class="tag">FastAPI</span>
+          <span class="tag">Python</span>
+          <span class="tag">Vue</span>
+          <span class="tag">Dart</span>
+          <span class="tag">AWS</span>
+          <span class="tag">GCP</span>
+          <span class="tag">Azure</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-inner">
+        <div class="footer-copy">
+          <h2>Get in touch</h2>
+          <p><a href="mailto:ajiteshbankulawork@gmail.com">ajiteshbankulawork@gmail.com</a></p>
+        </div>
+        <div class="footer-links">
+          <a href="Ajitesh_Bankula_Internship_Resume.pdf">Resume ↗</a>
+          <a href="https://github.com/ajiteshbankulaa/">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/ajitesh-bankula-6175081a7/">LinkedIn ↗</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script defer src="site.js?v=2026v1"></script>
 </body>
 </html>
