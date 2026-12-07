@@ -77,3 +77,14 @@ a:hover,summary:hover strong{text-decoration:underline}
 .benchmark strong{font-size:32px;margin-right:6px}
 .benchmark small{display:block;text-transform:none;letter-spacing:0}
 .spring{display:block}
+
+/* Project diagrams share the site's baseline grid. */
+.feature-row{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 4vw;align-items:start}
+.feature-row h3{font-size:clamp(32px,3.8vw,54px)}
+.feature-row .schematic{max-width:68ch;border:0;border-block:1px solid #a8a8a5}
+.feature-row .schematic figcaption{padding:8px 0 2px;border:0}
+.feature-row .schematic ol{padding:4px 0 10px}
+.feature-row .benchmark{margin:15px 0}
+.benchmark strong{letter-spacing:-.05em}
+.benchmark small{color:#464646;margin-top:3px}
+@media(max-width:680px){.feature-row{grid-template-columns:minmax(0,1fr);gap:10px}}
