@@ -23,3 +23,9 @@ header{border-bottom:4px solid;gap:20px}nav{flex-wrap:wrap;gap:10px 18px}nav a{f
 .bot{position:relative;flex:none;align-self:center;width:46px;height:30px;background:var(--acid);border:3px solid var(--ink);border-radius:3px;display:flex;justify-content:center;align-items:center;gap:7px;transform:rotate(-6deg);margin:8px}.bot i{width:6px;height:9px;background:var(--ink)}.bot:before,.bot:after{content:'';position:absolute;background:var(--ink);width:4px;height:9px}.bot:before{top:-10px;left:10px;transform:rotate(-20deg)}.bot:after{bottom:-8px;right:6px;box-shadow:-23px 0 var(--ink)}
 @media(prefers-reduced-motion:no-preference){.seen .bot{animation:hop .65s ease-out}.seen .bot i{animation:blink .6s ease-out}@keyframes hop{45%{transform:translateY(-9px) rotate(8deg)}}@keyframes blink{50%{transform:scaleY(.2)}}}
 @media(max-width:760px){.skillgrid,.oss-pair,.research,.rpi-foot,.game-copy{grid-template-columns:1fr}.skillgrid a{align-items:center}.game-copy{gap:6px}.cover{max-width:100%}.hero figure{width:96%}nav{column-gap:12px}.game-head span{display:block}.sectiontitle small{max-width:17ch}.bot{margin-left:auto}}
+.hobby-intro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:32px}
+.hobby-intro article{border:2px solid;padding:18px}
+.hobby-intro h3,.hobby-games{font-size:30px;margin-bottom:12px}
+#mehr{background:transparent;color:inherit;margin:0}
+#mehr .notes h4{margin:16px 0 4px}
+@media(max-width:540px){.hobby-intro{grid-template-columns:1fr}}
