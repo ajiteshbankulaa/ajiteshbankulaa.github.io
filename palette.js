@@ -1,7 +1,7 @@
 (() => {
   const root = document.documentElement;
   const media = matchMedia("(prefers-color-scheme: dark)");
-  let mode = "auto", ink = "graphite";
+  let mode = "auto", ink = "cobalt";
   try {
     mode = localStorage.getItem("portfolio-mode") || mode;
     ink = localStorage.getItem("portfolio-ink") || ink;

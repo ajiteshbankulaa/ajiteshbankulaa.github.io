@@ -18,3 +18,30 @@ body{max-width:1370px;margin:auto}
 #sound,.spring{background:var(--panel)}
 footer a:hover{color:var(--spot)}
 @media(max-width:760px){.prefs{display:flex;flex-wrap:wrap;margin:0}.site-index nav a{gap:4px}.site-index nav svg{width:17px}}
+
+body{max-width:1210px;font-size:16px}
+.site-index{padding-top:38px;gap:15px}
+.site-index nav a{font-weight:550}
+.site-index nav a[aria-current]{text-decoration:none;background:color-mix(in srgb,var(--spot) 9%,transparent);border-radius:3px}
+.site-index .nav-item:nth-child(2) svg{--spot:#819bbd}
+.site-index .nav-item:nth-child(3) svg{--spot:#ca946a}
+.site-index .nav-item:nth-child(4) svg{--spot:#a493b9}
+.site-index .nav-item:nth-child(5) svg{--spot:#ce8273}
+.appearance,.appearance:last-of-type{border:0}
+.appearance summary{display:list-item;list-style:disclosure-closed;padding:4px 0;color:var(--muted);font:13px/1.5 Consolas,monospace}
+.appearance[open] summary{list-style:disclosure-open}
+.appearance .prefs{margin:8px 0}
+main section,footer{padding-inline:clamp(20px,4.4vw,64px)}
+.hero{border:0;padding-block:clamp(32px,4vw,58px) 20px}
+.hero h1,.sectiontitle h1{font-size:clamp(39px,4.5vw,62px);letter-spacing:-.055em}
+.hero p{font-size:clamp(18px,2vw,23px);max-width:52ch}
+.about-note p{font-size:16px;line-height:1.65;max-width:66ch;margin:14px 0}
+.about-note a,.home-index a{color:var(--spot)}
+.home-index{flex-wrap:wrap;gap:8px 21px;margin-top:20px;font-size:14px}
+.sectiontitle{border-top:1px solid var(--line);padding-top:16px;margin-bottom:18px}
+.sectiontitle h2,footer h2{font-size:clamp(27px,3vw,40px);letter-spacing:-.045em}
+.feature-row{border-top:1px solid var(--line);grid-template-columns:minmax(140px,.78fr) minmax(0,1.7fr);gap:20px;padding:19px 0}
+.feature-row h3,#source h3,#rpi h3{font-size:clamp(24px,2.7vw,36px);letter-spacing:-.045em}
+.feature-row small{letter-spacing:.035em}.feature-row .benchmark strong{font-size:24px;color:var(--spot)}
+#source article{border:1px solid var(--line)}
+@media(max-width:760px){.site-index{padding:14px 20px;gap:6px}.feature-row{grid-template-columns:1fr;gap:10px}.site-index .appearance{margin:0}.home-index{display:grid;grid-template-columns:1fr 1fr}}
