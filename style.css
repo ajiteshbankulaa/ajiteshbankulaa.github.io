@@ -138,3 +138,17 @@ main section,footer{padding-inline:clamp(22px,5vw,76px)}
  .index-icon{width:15px}
  .index-mark{display:none}
 }
+
+.site-index{gap:14px;padding:30px 24px;background:var(--paper)}
+.site-index .brand{font-size:17px;letter-spacing:-.035em}
+.index-note{font-size:13px;line-height:1.5;color:#565650}
+.site-index nav{margin-top:7px}
+.site-index nav a{display:block;padding:5px 0;min-height:0;font-size:15px;font-weight:600}
+.site-index nav a:hover,.site-index nav a:focus-visible{background:transparent;text-decoration:underline}
+.index-utilities{display:flex;flex-wrap:wrap;gap:5px 13px;border-top:1px solid #c7c7c2;padding-top:10px;font:12px/1.5 Consolas,monospace}
+@media(max-width:760px){
+ .site-index{padding:14px 20px;gap:8px}
+ .site-index nav{margin-top:0}
+ .site-index nav a{padding:5px 0;font-size:14px}
+ .index-note{display:none}
+}
