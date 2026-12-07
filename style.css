@@ -110,3 +110,6 @@ a:hover,summary:hover strong{text-decoration:underline}
   margin:0;
   padding:0;
 }
+
+.evidence-link{font:12px/1.5 Consolas,monospace;color:#606060;text-decoration:none}
+.evidence-link:hover,.evidence-link:focus-visible{text-decoration:underline}
