@@ -317,18 +317,18 @@
      <p>
       In my GPS proposal, you can opt into spoken accuracy updates when the app starts or wakes, or press a button to check for yourself. I also worked on the About screen and headset menu, where a few labels stayed in English after you switched languages.
      </p>
-     <a href="https://github.com/soundscape-community/soundscape/pull/216">
-      GPS accuracy PR ↗
-     </a>
-     <small class="pr-status">
-      open
-     </small>
-     <a href="https://github.com/soundscape-community/soundscape/pull/242">
-      Localization PR ↗
-     </a>
-     <small class="pr-status">
-      closed without merge
-     </small>
+     <ul>
+      <li>
+       <a href="https://github.com/soundscape-community/soundscape/pull/216">
+        Propose spoken GPS accuracy checks ↗
+       </a>
+      </li>
+      <li>
+       <a href="https://github.com/soundscape-community/soundscape/pull/242">
+        Move hard-coded labels into translations ↗
+       </a>
+      </li>
+     </ul>
     </article>
     <div class="oss-pair">
      <article id="terraform">
@@ -342,7 +342,7 @@
        AWS can accept a delete request while the backup vault still exists. I submitted a change that polls until the vault is gone, with a configurable timeout, and checked it against AWS.
       </p>
       <a href="https://github.com/hashicorp/terraform-provider-aws/pull/50086">
-       Read the patch ↗
+       Wait for AWS Backup vault deletion ↗
       </a>
      </article>
      <article id="dask">
@@ -356,7 +356,7 @@
        What should happen if you hand KubeCluster a custom cluster spec and also pass options that conflict with it? My patch checks the inputs so you find out at setup time.
       </p>
       <a href="https://github.com/dask/dask-kubernetes/pull/979">
-       Read the patch ↗
+       Catch conflicting cluster options ↗
       </a>
      </article>
     </div>
