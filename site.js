@@ -1,3 +1,6 @@
+const legacyPages = {"skills": "projects", "work": "projects", "guard": "projects", "diffusion": "projects", "lunar": "projects", "trash": "projects", "local": "projects", "source": "contributions", "sound": "contributions", "terraform": "contributions", "dask": "contributions", "rpi": "background", "experience": "background", "handshake": "background", "aortem": "background", "research": "background", "games": "outside", "mehr": "outside"};
+const destination = legacyPages[location.hash.slice(1)];
+if (destination && /(?:\/|\/index\.html)$/.test(location.pathname)) location.replace(destination + ".html" + location.hash);
 function showLinkedProject() {
   const target = document.getElementById(location.hash.slice(1));
   if (target instanceof HTMLDetailsElement) {

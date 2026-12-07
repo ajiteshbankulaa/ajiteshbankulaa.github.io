@@ -1,893 +1,188 @@
 <!DOCTYPE html>
+
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <meta content="Ajitesh Bankula’s software engineering, video diffusion research, lunar landing studies and independent games." name="description"/>
-  <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Ajitesh Bankula’s software engineering, video diffusion research, lunar landing studies and independent games." name="description"/>
+<title>
    Ajitesh Bankula — Selected work
   </title>
-  <link href="style.css?v=fbb514a1d53e" rel="stylesheet"/>
- </head>
- <body>
-  <a class="skip" href="#featured">
+<link href="style.css?v=fbb514a1d53e" rel="stylesheet"/>
+<script src="palette.js"></script><link href="notebook.css" rel="stylesheet"/></head>
+<body>
+<a class="skip" href="#top">
    Skip to work
   </a>
-  <header class="site-index">
-   <a class="brand" href="#top">
+<header class="site-index">
+<a class="brand" href="index.html">
     Ajitesh Bankula
    </a>
-   <p class="index-note">
+<p class="index-note">
     Backend systems, game prototypes, and what I learned making them.
    </p>
-   <nav aria-label="Main">
-    <a href="#featured">
-     Projects
-    </a>
-    <a href="#skills">
-     Skills
-    </a>
-    <a href="#source">
-     Open source
-    </a>
-    <a href="#rpi">
-     RPI
-    </a>
-    <a href="#games">
-     Outside of work
-    </a>
-    <a href="#experience">
-     Experience
-    </a>
-   </nav>
-   <div class="index-utilities">
-    <a href="Ajitesh_Bankula_Internship_Resume.pdf">
+<nav aria-label="Main"><a aria-current="page" href="index.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="4" y="0"></rect><rect fill="currentColor" height="1" width="1" x="5" y="0"></rect><rect fill="currentColor" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="2" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="currentColor" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="currentColor" height="1" width="1" x="2" y="3"></rect><rect fill="currentColor" height="1" width="1" x="3" y="3"></rect><rect fill="currentColor" height="1" width="1" x="4" y="3"></rect><rect fill="currentColor" height="1" width="1" x="5" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="currentColor" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="4" y="4"></rect><rect fill="currentColor" height="1" width="1" x="5" y="4"></rect><rect fill="currentColor" height="1" width="1" x="3" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="2" y="6"></rect><rect fill="currentColor" height="1" width="1" x="3" y="6"></rect><rect fill="currentColor" height="1" width="1" x="1" y="7"></rect><rect fill="currentColor" height="1" width="1" x="2" y="7"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect></svg>Home</a><a href="projects.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="1" y="1"></rect><rect fill="currentColor" height="1" width="1" x="2" y="1"></rect><rect fill="currentColor" height="1" width="1" x="3" y="1"></rect><rect fill="currentColor" height="1" width="1" x="4" y="1"></rect><rect fill="currentColor" height="1" width="1" x="5" y="1"></rect><rect fill="currentColor" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="8" y="1"></rect><rect fill="currentColor" height="1" width="1" x="1" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="8" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="currentColor" height="1" width="1" x="2" y="3"></rect><rect fill="currentColor" height="1" width="1" x="3" y="3"></rect><rect fill="currentColor" height="1" width="1" x="4" y="3"></rect><rect fill="currentColor" height="1" width="1" x="5" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="currentColor" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="8" y="3"></rect><rect fill="currentColor" height="1" width="1" x="1" y="5"></rect><rect fill="currentColor" height="1" width="1" x="2" y="5"></rect><rect fill="currentColor" height="1" width="1" x="3" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="5" y="5"></rect><rect fill="currentColor" height="1" width="1" x="6" y="5"></rect><rect fill="currentColor" height="1" width="1" x="7" y="5"></rect><rect fill="currentColor" height="1" width="1" x="8" y="5"></rect><rect fill="currentColor" height="1" width="1" x="1" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="6"></rect><rect fill="currentColor" height="1" width="1" x="8" y="6"></rect><rect fill="currentColor" height="1" width="1" x="1" y="7"></rect><rect fill="currentColor" height="1" width="1" x="2" y="7"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect><rect fill="currentColor" height="1" width="1" x="7" y="7"></rect><rect fill="currentColor" height="1" width="1" x="8" y="7"></rect></svg>Projects</a><a href="contributions.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="2" y="0"></rect><rect fill="currentColor" height="1" width="1" x="3" y="0"></rect><rect fill="currentColor" height="1" width="1" x="6" y="0"></rect><rect fill="currentColor" height="1" width="1" x="7" y="0"></rect><rect fill="currentColor" height="1" width="1" x="2" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="2" y="2"></rect><rect fill="currentColor" height="1" width="1" x="3" y="2"></rect><rect fill="currentColor" height="1" width="1" x="6" y="2"></rect><rect fill="currentColor" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="3" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="currentColor" height="1" width="1" x="3" y="4"></rect><rect fill="currentColor" height="1" width="1" x="4" y="4"></rect><rect fill="currentColor" height="1" width="1" x="5" y="4"></rect><rect fill="currentColor" height="1" width="1" x="6" y="4"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="5" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="6"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect></svg>Open source</a><a href="background.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="2" y="0"></rect><rect fill="currentColor" height="1" width="1" x="3" y="0"></rect><rect fill="currentColor" height="1" width="1" x="4" y="0"></rect><rect fill="currentColor" height="1" width="1" x="5" y="0"></rect><rect fill="currentColor" height="1" width="1" x="6" y="0"></rect><rect fill="currentColor" height="1" width="1" x="7" y="0"></rect><rect fill="currentColor" height="1" width="1" x="8" y="0"></rect><rect fill="currentColor" height="1" width="1" x="1" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="8" y="1"></rect><rect fill="currentColor" height="1" width="1" x="1" y="2"></rect><rect fill="currentColor" height="1" width="1" x="2" y="2"></rect><rect fill="currentColor" height="1" width="1" x="3" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="8" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="8" y="3"></rect><rect fill="currentColor" height="1" width="1" x="1" y="4"></rect><rect fill="currentColor" height="1" width="1" x="2" y="4"></rect><rect fill="currentColor" height="1" width="1" x="3" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="4"></rect><rect fill="currentColor" height="1" width="1" x="8" y="4"></rect><rect fill="currentColor" height="1" width="1" x="1" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="5"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="5"></rect><rect fill="currentColor" height="1" width="1" x="8" y="5"></rect><rect fill="currentColor" height="1" width="1" x="1" y="6"></rect><rect fill="currentColor" height="1" width="1" x="2" y="6"></rect><rect fill="currentColor" height="1" width="1" x="3" y="6"></rect><rect fill="currentColor" height="1" width="1" x="4" y="6"></rect><rect fill="currentColor" height="1" width="1" x="5" y="6"></rect><rect fill="currentColor" height="1" width="1" x="6" y="6"></rect><rect fill="currentColor" height="1" width="1" x="7" y="6"></rect><rect fill="currentColor" height="1" width="1" x="8" y="6"></rect><rect fill="currentColor" height="1" width="1" x="2" y="7"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect><rect fill="currentColor" height="1" width="1" x="7" y="7"></rect><rect fill="currentColor" height="1" width="1" x="8" y="7"></rect></svg>Experience &amp; RPI</a><a href="outside.html"><svg aria-hidden="true" height="23" shape-rendering="crispEdges" viewbox="0 0 10 9" width="23"><rect fill="currentColor" height="1" width="1" x="3" y="0"></rect><rect fill="currentColor" height="1" width="1" x="4" y="0"></rect><rect fill="currentColor" height="1" width="1" x="5" y="0"></rect><rect fill="currentColor" height="1" width="1" x="6" y="0"></rect><rect fill="currentColor" height="1" width="1" x="2" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="1"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="1"></rect><rect fill="currentColor" height="1" width="1" x="7" y="1"></rect><rect fill="currentColor" height="1" width="1" x="1" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="2"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="2"></rect><rect fill="currentColor" height="1" width="1" x="8" y="2"></rect><rect fill="currentColor" height="1" width="1" x="1" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="2" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="3"></rect><rect fill="currentColor" height="1" width="1" x="6" y="3"></rect><rect fill="var(--spot)" height="1" width="1" x="7" y="3"></rect><rect fill="currentColor" height="1" width="1" x="8" y="3"></rect><rect fill="currentColor" height="1" width="1" x="2" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="3" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="4"></rect><rect fill="var(--spot)" height="1" width="1" x="6" y="4"></rect><rect fill="currentColor" height="1" width="1" x="7" y="4"></rect><rect fill="currentColor" height="1" width="1" x="8" y="4"></rect><rect fill="currentColor" height="1" width="1" x="3" y="5"></rect><rect fill="currentColor" height="1" width="1" x="4" y="5"></rect><rect fill="currentColor" height="1" width="1" x="5" y="5"></rect><rect fill="currentColor" height="1" width="1" x="6" y="5"></rect><rect fill="currentColor" height="1" width="1" x="3" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="4" y="6"></rect><rect fill="var(--spot)" height="1" width="1" x="5" y="6"></rect><rect fill="currentColor" height="1" width="1" x="6" y="6"></rect><rect fill="currentColor" height="1" width="1" x="3" y="7"></rect><rect fill="currentColor" height="1" width="1" x="4" y="7"></rect><rect fill="currentColor" height="1" width="1" x="5" y="7"></rect><rect fill="currentColor" height="1" width="1" x="6" y="7"></rect></svg>Outside work</a></nav>
+<div class="index-utilities">
+<a href="Ajitesh_Bankula_Internship_Resume.pdf">
      Résumé
     </a>
-    <a href="https://github.com/ajiteshbankulaa">
+<a href="https://github.com/ajiteshbankulaa">
      GitHub
     </a>
-    <a href="#contact">
+<a href="#contact">
      Contact
     </a>
-   </div>
-  </header>
-  <main id="top">
-   <section class="hero">
-    <div>
-     <h1>
+</div>
+<div class="prefs"><label>Appearance<select id="mode"><option value="auto">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label><label>Ink<select id="ink"><option value="graphite">Graphite</option><option value="cobalt">Cobalt</option><option value="copper">Copper</option><option value="violet">Violet</option></select></label></div></header>
+<main id="top">
+<section class="hero">
+<div>
+<h1>
       Ajitesh Bankula
      </h1>
-     <p>
+<p>
       I’m Ajitesh. I like tracing how systems work, from a packet hitting the kernel to the moment a player presses a button.
      </p>
-    </div>
-   </section>
-   <section id="featured">
-    <div class="sectiontitle">
-     <h2>
+</div>
+</section>
+<section id="featured">
+<div class="sectiontitle">
+<h2>
       Featured work
       <span>
        .
       </span>
-     </h2>
-    </div>
-    <article class="feature-row">
-     <div>
-      <small>
+</h2>
+</div>
+<article class="feature-row">
+<div>
+<small>
        Infrastructure / Go + eBPF
       </small>
-      <h3>
+<h3>
        Inference Guard
       </h3>
-     </div>
-     <div>
-      <p>
+</div>
+<div>
+<p>
        What happens between an inference request hitting the network and that job being settled? I built the pieces along that path, from a Linux packet filter to a job ledger.
       </p>
-      <figure class="schematic">
-       <figcaption>
+<figure class="schematic">
+<figcaption>
         Request path
        </figcaption>
-       <ol>
-        <li>
+<ol>
+<li>
          XDP filter
         </li>
-        <li>
+<li>
          Go gateway
         </li>
-        <li>
+<li>
          Kafka
         </li>
-        <li>
+<li>
          Temporal
         </li>
-        <li>
+<li>
          PostgreSQL ledger
         </li>
-       </ol>
-      </figure>
-      <p class="benchmark">
-       <strong>
+</ol>
+</figure>
+<p class="benchmark">
+<strong>
         1.16M
        </strong>
        median drops/sec
        <small>
         Generic XDP on an isolated virtual Ethernet pair on an AWS EKS worker. Packet filter only.
        </small>
-      </p>
-      <a aria-label="See the request flow and benchmark" class="evidence-link" href="#guard">
+</p>
+<a aria-label="See the request flow and benchmark" class="evidence-link" href="projects.html#guard">
        Project details
       </a>
-     </div>
-    </article>
-    <article class="feature-row">
-     <div>
-      <small>
+</div>
+</article>
+<article class="feature-row">
+<div>
+<small>
        Full stack / Internship
       </small>
-      <h3>
+<h3>
        Aortem
       </h3>
-     </div>
-     <div>
-      <p>
+</div>
+<div>
+<p>
        I built the Vue form and FastAPI endpoints for configuring Dart serverless functions. A shared workflow handled provisioning across AWS, GCP, and Azure.
       </p>
-      <figure class="schematic">
-       <figcaption>
+<figure class="schematic">
+<figcaption>
         Deployment path
        </figcaption>
-       <ol>
-        <li>
+<ol>
+<li>
          Vue form
         </li>
-        <li>
+<li>
          FastAPI validation
         </li>
-        <li>
+<li>
          AWS / GCP / Azure
         </li>
-       </ol>
-      </figure>
-      <a aria-label="See the deployment work" class="evidence-link" href="#aortem">
+</ol>
+</figure>
+<a aria-label="See the deployment work" class="evidence-link" href="background.html#aortem">
        Project details
       </a>
-     </div>
-    </article>
-    <article class="feature-row">
-     <div>
-      <small>
+</div>
+</article>
+<article class="feature-row">
+<div>
+<small>
        Full stack / HackRPI winner
       </small>
-      <h3>
+<h3>
        TrashCam
       </h3>
-     </div>
-     <div>
-      <p>
+</div>
+<div>
+<p>
        Our HackRPI team built a waste-monitoring dashboard that paired UDP sensor readings with YOLOv8 detections. The system tracked objects across frames and refreshed the React dashboard every two seconds. We took first place overall.
       </p>
-      <a aria-label="See how TrashCam worked" class="evidence-link" href="#trash">
+<a aria-label="See how TrashCam worked" class="evidence-link" href="projects.html#trash">
        Project details
       </a>
-     </div>
-    </article>
-   </section>
-   <section id="skills">
-    <div class="sectiontitle">
-     <h2>
-      Find a skill
-      <span>
-       .
-      </span>
-     </h2>
-     <small>
-      Jump to where I used it ↓
-     </small>
-    </div>
-    <div class="skillgrid">
-     <div class="skill-group">
-      <h3>
-       Full stack
-      </h3>
-      <a href="#aortem">
-       <b>
-        FastAPI · Vue · AWS / GCP / Azure
-       </b>
-       <span>
-        Aortem ↘
-       </span>
-      </a>
-      <a href="#trash">
-       <b>
-        React · UDP · YOLOv8
-       </b>
-       <span>
-        TrashCam ↘
-       </span>
-      </a>
-     </div>
-     <div class="skill-group">
-      <h3>
-       Accessibility &amp; mobile
-      </h3>
-      <a href="#sound">
-       <b>
-        Accessibility · iOS localization
-       </b>
-       <span>
-        Soundscape ↘
-       </span>
-      </a>
-     </div>
-     <div class="skill-group">
-      <h3>
-       AI &amp; evaluation
-      </h3>
-      <a href="#diffusion">
-       <b>
-        Python · PyTorch · NumPy · OpenCV
-       </b>
-       <span>
-        RPI diffusion research ↘
-       </span>
-      </a>
-      <a href="#handshake">
-       <b>
-        Docker · regression testing
-       </b>
-       <span>
-        Handshake ↘
-       </span>
-      </a>
-     </div>
-     <div class="skill-group">
-      <h3>
-       Infrastructure
-      </h3>
-      <a href="#guard">
-       <b>
-        Go · C · Linux / eBPF
-       </b>
-       <span>
-        Inference Guard ↘
-       </span>
-      </a>
-      <a href="#guard">
-       <b>
-        Redis · Kafka · PostgreSQL · Temporal
-       </b>
-       <span>
-        Inference Guard ↘
-       </span>
-      </a>
-      <a href="#terraform">
-       <b>
-        Go · AWS SDK · Terraform
-       </b>
-       <span>
-        AWS Provider patch ↘
-       </span>
-      </a>
-      <a href="#dask">
-       <b>
-        Python · Kubernetes
-       </b>
-       <span>
-        Dask input validation ↘
-       </span>
-      </a>
-     </div>
-     <div class="skill-group">
-      <h3>
-       Game development
-      </h3>
-      <a href="#mehr">
-       <b>
-        C++ · Unreal Engine 5
-       </b>
-       <span>
-        MEHR / Jan Arpan ↘
-       </span>
-      </a>
-     </div>
-    </div>
-   </section>
-   <section id="source">
-    <div class="sectiontitle">
-     <h2>
-      Open source
-      <span>
-       .
-      </span>
-     </h2>
-    </div>
-    <article id="sound">
-     <small>
-      Accessibility / iOS
-     </small>
-     <h3>
-      Soundscape
-     </h3>
-     <p>
-      Soundscape uses spatial audio to help blind and low-vision travelers get a sense of what’s around them. One thing I wanted to know was pretty simple. If the phone is unsure where I am, can it tell me?
-     </p>
-     <p>
-      In my GPS proposal, you can opt into spoken accuracy updates when the app starts or wakes, or press a button to check for yourself. I also worked on the About screen and headset menu, where a few labels stayed in English after you switched languages.
-     </p>
-     <ul>
-      <li>
-       <a aria-label="Propose spoken GPS accuracy checks" class="evidence-link" href="https://github.com/soundscape-community/soundscape/pull/216">
-        GPS proposal
-       </a>
-      </li>
-      <li>
-       <a aria-label="Move hard-coded labels into translations" class="evidence-link" href="https://github.com/soundscape-community/soundscape/pull/242">
-        Localization proposal
-       </a>
-      </li>
-     </ul>
-    </article>
-    <div class="oss-pair">
-     <article id="terraform">
-      <small>
-       Go / AWS SDK / Terraform
-      </small>
-      <h3>
-       Terraform AWS Provider
-      </h3>
-      <p>
-       AWS can accept a delete request while the backup vault still exists. I submitted a change that polls until the vault is gone, with a configurable timeout, and checked it against AWS.
-      </p>
-      <a aria-label="Wait for AWS Backup vault deletion" class="evidence-link" href="https://github.com/hashicorp/terraform-provider-aws/pull/50086">
-       Pull request
-      </a>
-     </article>
-     <article id="dask">
-      <small>
-       Python / Kubernetes
-      </small>
-      <h3>
-       Dask Kubernetes
-      </h3>
-      <p>
-       What should happen if you hand KubeCluster a custom cluster spec and also pass options that conflict with it? My patch checks the inputs so you find out at setup time.
-      </p>
-      <a aria-label="Catch conflicting cluster options" class="evidence-link" href="https://github.com/dask/dask-kubernetes/pull/979">
-       Pull request
-      </a>
-     </article>
-    </div>
-   </section>
-   <section id="rpi">
-    <div class="sectiontitle">
-     <h2>
-      At RPI
-      <span>
-       .
-      </span>
-     </h2>
-    </div>
-    <div class="research">
-     <div>
-      <small>
-       Undergraduate research / 2025
-      </small>
-      <h3>
-       Why does the color drift?
-      </h3>
-      <p>
-       A generated video can start with colors you like and look washed out a few frames later. At Rensselaer Polytechnic Institute I traced what the decoder was doing, then tried a four-channel correction while the model was running.
-      </p>
-      <a aria-label="Paper, slides &amp; results" class="evidence-link" href="https://ajiteshbankulaa.github.io/BiasedSDVideoGeneration/">
-       Research archive
-      </a>
-     </div>
-     <div class="stat">
-      <b>
-       74%
-      </b>
-      <span>
-       less saturation drift across my evaluation set
-      </span>
-      <small>
-       35 clips / 560 frames
-      </small>
-     </div>
-    </div>
-    <div class="rpi-foot">
-     <p>
-      <b>
-       Teaching assistant
-      </b>
-      <br/>
-      Alongside research, I’ve also worked as a TA at RPI.
-     </p>
-     <p>
-      <b>
-       HackRPI 2025
-      </b>
-      <br/>
-      Our TrashCam team took first place overall.
-      <a aria-label="See the build" class="evidence-link" href="#trash">
-       Project details
-      </a>
-     </p>
-    </div>
-   </section>
-   <section id="work">
-    <div class="sectiontitle">
-     <h2>
-      Selected work
-      <span>
-       .
-      </span>
-     </h2>
-     <small>
-      Engineering &amp; research
-     </small>
-    </div>
-    <details id="guard">
-     <summary>
-      <span>
-       <small>
-        Systems · Go / C / Python
-       </small>
-       <strong>
-        eBPF Inference Guard
-       </strong>
-      </span>
-      <span class="lead">
-       A packet’s route from the Linux kernel to a settled inference job.
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <p>
-       An XDP filter drops traffic at the network interface. The Go gateway checks each agent’s signature and token budget before publishing a verified job to Kafka. A Temporal workflow coordinates settlement in a FastAPI double-entry ledger backed by PostgreSQL.
-      </p>
-      <p>
-       On an isolated virtual Ethernet pair on an AWS EKS worker, generic XDP dropped a median 1.16 million packets per second. The benchmark measures the packet filter alone.
-      </p>
-      <a aria-label="Source code for ebpf-inference-guard" class="evidence-link" href="https://github.com/ajiteshbankulaa/ebpf-inference-guard">
-       Source
-      </a>
-     </div>
-    </details>
-    <details id="diffusion">
-     <summary>
-      <span>
-       <small>
-        Research · PyTorch / OpenCV
-       </small>
-       <strong>
-        Video diffusion drift
-       </strong>
-      </span>
-      <span class="lead">
-       Keeping color and contrast steady across generated video.
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <p>
-       At RPI I measured eight frame-level metrics across 35 Stable Video Diffusion clips, 560 frames in total. I used NumPy activation traces and linear regression to derive a four-channel correction for the decoder.
-      </p>
-      <p>
-       A PyTorch hook applied the correction at inference time. In this evaluation, saturation drift fell 74% and contrast drift fell 14%, with the model weights held fixed.
-      </p>
-      <a aria-label="Explore the project" class="evidence-link" href="https://ajiteshbankulaa.github.io/BiasedSDVideoGeneration/">
-       Research archive
-      </a>
-     </div>
-    </details>
-    <details id="lunar">
-     <summary>
-      <span>
-       <small>
-        Space Apps · 3D visualization
-       </small>
-       <strong>
-        Umbra-X
-       </strong>
-      </span>
-      <span class="lead">
-       What difference does moving a lunar landing pad 280 meters make?
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <p>
-       For the 2026 NASA Space Apps Challenge, our team built a browser tool to compare dates and pads against terrain, sunlight, Earth visibility and battery requirements.
-      </p>
-      <p>
-       In the illustrated 15-day window, delaying the landing by 48 hours at Shackleton Ridge pad 481 reduced the longest modeled Earth obstruction from 103.7 to 55.7 hours. Moving to pad 479 at the later date brought it down to 4.8 hours.
-      </p>
-      <a aria-label="Explore the project" class="evidence-link" href="https://umbra-x.mbra.workers.dev/?intro=1">
-       Demo
-      </a>
-      <figure class="schematic">
-       <figcaption>
-        Longest modeled Earth obstruction
-       </figcaption>
-       <dl>
-        <div>
-         <dt>
-          Pad 481, original date
-         </dt>
-         <dd>
-          103.7 h
-         </dd>
-        </div>
-        <div>
-         <dt>
-          Pad 481, 48 hours later
-         </dt>
-         <dd>
-          55.7 h
-         </dd>
-        </div>
-        <div>
-         <dt>
-          Pad 479, same later date
-         </dt>
-         <dd>
-          4.8 h
-         </dd>
-        </div>
-       </dl>
-      </figure>
-     </div>
-    </details>
-    <details id="trash">
-     <summary>
-      <span>
-       <small>
-        HackRPI · First place overall, 2025
-       </small>
-       <strong>
-        TrashCam
-       </strong>
-      </span>
-      <span class="lead">
-       Tracking discarded objects across camera frames.
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <p>
-       Our waste-monitoring system paired UDP sensor readings with YOLOv8 detections. Multi-frame tracking kept an object’s identity across successive observations.
-      </p>
-      <p>
-       A FastAPI backend fed a React dashboard that refreshed every two seconds. The team took first place overall at HackRPI 2025.
-      </p>
-      <a aria-label="Source code for TrashcamAjitesh" class="evidence-link" href="https://github.com/ajiteshbankulaa/TrashcamAjitesh">
-       Source
-      </a>
-     </div>
-    </details>
-    <details id="local">
-     <summary>
-      <span>
-       <small>
-        Personal tools · Windows
-       </small>
-       <strong>
-        Local Net
-       </strong>
-      </span>
-      <span class="lead">
-       A local model with a project workspace of its own.
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <p>
-       Local Net brings local chat, project files and a persistent personal agent into one workspace. It can run in a browser dashboard or a Windows app window.
-      </p>
-      <p>
-       A Python harness provides the entry point. The project is available under the MIT license.
-      </p>
-      <a aria-label="Source code for local-net" class="evidence-link" href="https://github.com/ajiteshbankulaa/local-net">
-       Source
-      </a>
-     </div>
-    </details>
-   </section>
-   <section id="games">
-    <div class="sectiontitle">
-     <h2>
-      Hobbies
-      <span>
-       .
-      </span>
-     </h2>
-     <small>
-      Game development, boxing &amp; exercise
-     </small>
-     <span aria-hidden="true" class="bot">
-      <i>
-      </i>
-      <i>
-      </i>
-     </span>
-    </div>
-    <div class="hobby-intro">
-     <article>
-      <h3>
-       Boxing
-      </h3>
-      <p>
-       I box and enjoy working on footwork and technique.
-      </p>
-     </article>
-     <article>
-      <h3>
-       Exercise
-      </h3>
-      <p>
-       I like staying active and making time for exercise.
-      </p>
-     </article>
-    </div>
-    <h3 class="hobby-games">
-     Games I make
-    </h3>
-    <article class="spring">
-     <div>
-      <small>
-       Game poem / Bitsy
-      </small>
-      <h3>
-       A Million Years
-       <br/>
-       of Spring
-      </h3>
-      <p>
-       A million years from now, the mines have closed. You return to the same valley six times over sixty years. Start a pump, plant a seed, move a stone away from a root. The shelter door marks the end of each visit.
-      </p>
-      <a class="button" href="spring.html">
-       Play in your browser ↗
-      </a>
-      <p class="hint">
-       Move with WASD or arrow keys. Space advances the text.
-      </p>
-     </div>
-    </article>
-    <details id="mehr">
-     <summary>
-      <span>
-       <small>
-        In development · Unreal Engine 5.8 · C++
-       </small>
-       <strong>
-        MEHR / Jan Arpan
-       </strong>
-      </span>
-      <span class="lead">
-       A first-person game set in an Indo-Persian neon-punk city.
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <h4>
-       The city after dark
-      </h4>
-      <p>
-       I’m building a first-person game in an Indo-Persian neon-punk city. The streets are where the two halves of the design meet. Carved arches, screened windows and canals shape the place during the day. After dark, signs and reflections pull your eye through it.
-      </p>
-      <h4>
-       One tool, three verbs
-      </h4>
-      <p>
-       The Triveni started in the fiction as a civic repair tool. Bind holds unstable machinery together, Sever cuts damaged parts away, and Return brings material back. That history matters to the combat design. You’re carrying something people in this city once used to keep it running.
-      </p>
-      <h4>
-       Inside the prototype
-      </h4>
-      <p>
-       The Unreal project has C++ systems for encounter direction, weapon traces, district layout, dialogue and save profiles. I’m still developing the game.
-      </p>
-     </div>
-    </details>
-    <details>
-     <summary>
-      <span>
-       <small>
-        Python · Pygame
-       </small>
-       <strong>
-        Dungeon Pong
-       </strong>
-      </span>
-      <span class="lead">
-       A paddle game set inside the Cathedral of Return.
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <p>
-       Five dungeons hold 25 encounters apiece. Relic drafts offer sidegrades, while boss patterns give the player new timing problems. Progress comes from learning those patterns and piecing together the Cathedral’s memories.
-      </p>
-      <a aria-label="Source code for dungeon-pong" class="evidence-link" href="https://github.com/ajiteshbankulaa/dungeon-pong">
-       Source
-      </a>
-     </div>
-    </details>
-    <details>
-     <summary>
-      <span>
-       <small>
-        Private prototype · Roblox
-       </small>
-       <strong>
-        Don’t Wake the Giants
-       </strong>
-      </span>
-      <span class="lead">
-       A stealth game where dashing has an audible cost.
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <p>
-       Development centered on how the noise from a dash changes a giant’s chase behavior. The stealth meter exposes that feedback, while work on inventory grids, mobile run controls and the HUD brings the same decisions onto a touch screen.
-      </p>
-     </div>
-    </details>
-    <details>
-     <summary>
-      <span>
-       <small>
-        Private prototype · Roblox
-       </small>
-       <strong>
-        Territorial Conquest
-       </strong>
-      </span>
-      <span class="lead">
-       A 2.5D strategy match that begins with one capital.
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <p>
-       Players choose an open tile before the countdown. A server-authoritative simulation handles neutral expansion, troop growth, attacks, bots and victory checks. The prototype hub supports difficulty, map themes, room codes and bot slots. The lobby browser was built for local Studio testing.
-      </p>
-     </div>
-    </details>
-   </section>
-   <section id="experience">
-    <div class="sectiontitle">
-     <h2>
-      Experience
-      <span>
-       .
-      </span>
-     </h2>
-     <a href="Ajitesh_Bankula_Internship_Resume.pdf">
-      Full résumé ↗
-     </a>
-    </div>
-    <details id="handshake">
-     <summary>
-      <span>
-       <small>
-        Apr–Aug 2026
-       </small>
-       <strong>
-        Handshake
-       </strong>
-      </span>
-      <span class="lead">
-       AI Engineering Fellow
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <p>
-       I reproduced bugs and implemented reference fixes in Python, C++ and Go repositories. Docker test suites and deterministic edge cases helped evaluate whether model-generated patches fixed the underlying behavior.
-      </p>
-     </div>
-    </details>
-    <details id="aortem">
-     <summary>
-      <span>
-       <small>
-        Mar–Apr 2026
-       </small>
-       <strong>
-        Aortem Inc. (VenturSeed)
-       </strong>
-      </span>
-      <span class="lead">
-       Software Engineering Intern
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <p>
-       I built FastAPI endpoints and a Vue frontend to validate deployment inputs for Dart serverless functions. A shared provisioning workflow generated cloud-specific configurations for AWS, GCP and Azure.
-      </p>
-     </div>
-    </details>
-    <details id="research">
-     <summary>
-      <span>
-       <small>
-        Mar–Aug 2025
-       </small>
-       <strong>
-        Rensselaer Polytechnic Institute
-       </strong>
-      </span>
-      <span class="lead">
-       Undergraduate Researcher
-      </span>
-      <b aria-hidden="true" class="plus">
-      </b>
-     </summary>
-     <div class="notes">
-      <p>
-       I built the inference hooks and frame-analysis pipeline for the video diffusion study above. The research archive includes the paper, slides, results and code.
-      </p>
-     </div>
-    </details>
-    <div class="education">
-     <div>
-      <h3>
-       Education
-      </h3>
-      <p>
-       <b>
-        University of Illinois Urbana-Champaign
-       </b>
-       <br/>
-       Master of Computer Science · Expected May 2028
-      </p>
-      <p>
-       <b>
-        Rensselaer Polytechnic Institute
-       </b>
-       <br/>
-       B.S. in Computer Science · December 2026
-      </p>
-     </div>
-    </div>
-   </section>
-  </main>
-  <footer id="contact">
-   <h2>
+</div>
+</article>
+</section>
+
+
+
+
+
+
+</main>
+<footer id="contact">
+<h2>
     Get in touch
     <span>
      .
     </span>
-   </h2>
-   <a href="mailto:ajiteshbankulawork@gmail.com">
+</h2>
+<a href="mailto:ajiteshbankulawork@gmail.com">
     ajiteshbankulawork@gmail.com ↗
    </a>
-   <p>
-    <a href="https://github.com/ajiteshbankulaa/">
+<p>
+<a href="https://github.com/ajiteshbankulaa/">
      GitHub ↗
     </a>
-    <a href="https://www.linkedin.com/in/ajitesh-bankula-6175081a7/">
+<a href="https://www.linkedin.com/in/ajitesh-bankula-6175081a7/">
      LinkedIn ↗
     </a>
-   </p>
-  </footer>
-  <script defer="" src="site.js">
-  </script>
- </body>
+</p>
+</footer>
+<script defer="" src="site.js?v=pages1">
+</script>
+</body>
 </html>
