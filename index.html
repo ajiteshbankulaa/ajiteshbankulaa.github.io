@@ -79,18 +79,18 @@
     <article class="feature-row">
      <div>
       <small>
-       Accessibility / iOS
+       Infrastructure / Go + eBPF
       </small>
       <h3>
-       Soundscape
+       Inference Guard
       </h3>
      </div>
      <div>
       <p>
-       A few buttons stayed in English after switching languages. I proposed using localization keys for those labels. In a separate PR, I added an opt-in spoken GPS accuracy check and a button to hear the current reading on demand.
+       I traced an inference request from the network interface to settlement. In an isolated AWS EKS test, the XDP filter dropped a median 1.16 million packets per second.
       </p>
-      <a href="#sound">
-       See the Soundscape changes ↓
+      <a href="#guard">
+       See the request flow and benchmark ↓
       </a>
      </div>
     </article>
@@ -127,24 +127,6 @@
       </p>
       <a href="https://github.com/ajiteshbankulaa/local-net">
        Read the code and run instructions ↗
-      </a>
-     </div>
-    </article>
-    <article class="feature-row">
-     <div>
-      <small>
-       Infrastructure / Go + eBPF
-      </small>
-      <h3>
-       Inference Guard
-      </h3>
-     </div>
-     <div>
-      <p>
-       I traced an inference request from the network interface to settlement. In an isolated AWS EKS test, the XDP filter dropped a median 1.16 million packets per second.
-      </p>
-      <a href="#guard">
-       See the request flow and benchmark ↓
       </a>
      </div>
     </article>
@@ -303,12 +285,6 @@
      <small class="pr-status">
       closed without merge
      </small>
-     <figure class="soundshot">
-      <img alt="Soundscape screen with a button to check current GPS accuracy" loading="lazy" src="https://github.com/user-attachments/assets/aca1079c-811c-4b65-ab32-6894fb2500f2"/>
-      <figcaption>
-       Manual GPS accuracy check from PR #216
-      </figcaption>
-     </figure>
     </article>
     <div class="oss-pair">
      <article id="terraform">
